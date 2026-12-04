@@ -1,0 +1,19 @@
+name: campus-notice-verifier
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    ports:
+      - "127.0.0.1:55439:5432"
+    environment:
+      POSTGRES_USER: verifier
+      POSTGRES_PASSWORD: fictional-local-only
+      POSTGRES_DB: notice_verifier
+    volumes:
+      - fixtures:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U verifier -d notice_verifier"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  fixtures:

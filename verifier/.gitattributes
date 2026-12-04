@@ -1,0 +1,2 @@
+data/*.jsonl text eol=lf
+data/labels.sha256 text eol=lf

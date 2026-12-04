@@ -1,0 +1,58 @@
+name: campus-moderation
+services:
+  inference:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - local-models:/root/.ollama
+  text-inference:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    environment:
+      OLLAMA_NO_CLOUD: "1"
+    volumes:
+      - local-models:/root/.ollama
+  notices:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+    environment:
+      FAST_TEXT_CHECK: ${FAST_TEXT_CHECK:-0}
+      CAMPUS_VERIFIER_TOKEN: ${CAMPUS_VERIFIER_TOKEN:?Set the private notice verifier token}
+  worker: &worker
+    build:
+      context: .
+      dockerfile: Dockerfile.moderation
+    restart: unless-stopped
+    depends_on: [inference]
+    read_only: true
+    tmpfs:
+      - /tmp:size=1g
+    security_opt: ["no-new-privileges:true"]
+    cap_drop: [ALL]
+    environment: &worker-env
+      MODERATION_LANE: image
+      CAMPUS_VERIFIER_URL: http://notices:7860
+      CAMPUS_VERIFIER_TOKEN: ${CAMPUS_VERIFIER_TOKEN:?Set its private token}
+      MODERATION_LISTEN_DSN: ${MODERATION_LISTEN_DSN:?Set a session-mode PostgreSQL listener URL}
+      CAMPUS_ORIGIN: ${CAMPUS_ORIGIN:?Set the pilot web origin}
+      SUPABASE_URL: ${SUPABASE_URL:?Set the pilot Supabase URL}
+      SUPABASE_SERVICE_ROLE_KEY: ${SUPABASE_SERVICE_ROLE_KEY:?Set the private pilot worker credential}
+      OLLAMA_URL: http://inference:11434
+      MODERATION_MODEL: ${MODERATION_MODEL:-gemma3:4b}
+      MODERATION_VISION_MODEL: ${MODERATION_VISION_MODEL:-${MODERATION_MODEL:-gemma3:4b}}
+  text-worker:
+    <<: *worker
+    depends_on: [text-inference]
+    environment:
+      <<: *worker-env
+      FAST_TEXT_CHECK: ${FAST_TEXT_CHECK:-0}
+      MODERATION_LANE: text
+      OLLAMA_URL: http://text-inference:11434
+      MODERATION_MODEL: ${MODERATION_TEXT_MODEL:-${MODERATION_MODEL:-gemma3:4b}}
+
+volumes:
+  local-models:

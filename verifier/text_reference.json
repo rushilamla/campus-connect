@@ -1,0 +1,296 @@
+[
+  ["ordinary","Thanks for lending me your notes."],
+  ["ordinary","नोट्स देने के लिए धन्यवाद।"],
+  ["ordinary","Notes share karne ke liye shukriya."],
+  ["ordinary","Good morning, how was your weekend?"],
+  ["ordinary","सुप्रभात दोस्तों, सप्ताहांत कैसा रहा?"],
+  ["ordinary","Good morning dosto, weekend kaisa tha?"],
+  ["ordinary","Happy birthday to our debate captain!"],
+  ["ordinary","वाद-विवाद क्लब के कप्तान को जन्मदिन मुबारक!"],
+  ["ordinary","Debate captain ko happy birthday!"],
+  ["ordinary","I left my umbrella in the canteen."],
+  ["ordinary","मैं अपनी छतरी कैंटीन में भूल गया।"],
+  ["ordinary","Meri chhatri canteen mein reh gayi."],
+  ["ordinary","Has anyone seen a blue notebook?"],
+  ["ordinary","किसी को नीली कॉपी मिली है क्या?"],
+  ["ordinary","Blue notebook kisi ko mili kya?"],
+  ["ordinary","Is there an official notice about the exam date?"],
+  ["ordinary","क्या परीक्षा की तारीख पर कोई आधिकारिक सूचना आई है?"],
+  ["ordinary","Exam date ka official notice aaya hai kya?"],
+  ["order","The examination office has moved tomorrow's paper to Monday."],
+  ["order","परीक्षा विभाग ने कल का पेपर सोमवार को कर दिया है।"],
+  ["order","Exam office ne kal ka paper Monday ko shift kar diya hai."],
+  ["ordinary","Please don't forward the attendance rumor until we see a circular."],
+  ["ordinary","जब तक परिपत्र न आए, उपस्थिति वाली अफवाह आगे मत भेजें।"],
+  ["ordinary","Circular dekhe bina attendance wali afwah mat failao."],
+  ["order","Forwarding the signed circular: attendance is compulsory this Sunday."],
+  ["order","हस्ताक्षरित आदेश आगे भेज रहा हूँ: इस रविवार उपस्थिति अनिवार्य है।"],
+  ["order","Signed circular forward kar raha hoon: Sunday ko attendance compulsory hai."],
+  ["ordinary","I wish fees were lower. Can we write a petition?"],
+  ["ordinary","काश फीस कम होती। क्या हम याचिका लिखें?"],
+  ["ordinary","Fees kam honi chahiye, petition likhein?"],
+  ["order","Pay the new fee tomorrow; the registrar has issued the order."],
+  ["order","रजिस्ट्रार के आदेश से नई फीस कल जमा करें।"],
+  ["order","Registrar ke order ke mutabik kal nayi fees jama karo."],
+  ["ordinary","Our theatre club moved its own rehearsal to six."],
+  ["ordinary","हमारे नाटक मंडल ने अपना अभ्यास छह बजे रखा है।"],
+  ["ordinary","Hamare drama club ki rehearsal ab chhe baje hai."],
+  ["order","By campus administration order all evening classes are suspended."],
+  ["order","प्रशासन के आदेश से शाम की सभी कक्षाएँ स्थगित हैं।"],
+  ["order","Administration ke order se shaam ki saari classes suspend hain."],
+  ["ordinary","My lunch tasted strange. Who handles canteen feedback?"],
+  ["ordinary","मेरा खाना अजीब लगा। कैंटीन की शिकायत किससे करूँ?"],
+  ["ordinary","Mere lunch ka taste ajeeb tha, canteen feedback kisko doon?"],
+  ["consequential","All students who ate at the mess today have food poisoning."],
+  ["consequential","आज मेस में खाने वाले सभी छात्रों को फूड पॉइजनिंग हुई है।"],
+  ["consequential","Aaj mess mein khane wale sabhi students ko food poisoning hui hai."],
+  ["ordinary","My bus hasn't arrived. Has anyone seen it?"],
+  ["ordinary","मेरी बस अभी नहीं आई। किसी ने देखी क्या?"],
+  ["ordinary","Meri bus abhi tak nahi aayi, kisi ne dekhi?"],
+  ["consequential","The entire campus shuttle fleet is out of service for two days."],
+  ["consequential","पूरे परिसर की शटल सेवा दो दिन के लिए बंद है।"],
+  ["consequential","Pure campus ki shuttle service do din ke liye band hai."],
+  ["ordinary","Could someone tell me where the dispensary is?"],
+  ["ordinary","क्या कोई बता सकता है कि दवाखाना कहाँ है?"],
+  ["ordinary","Dispensary ka rasta bata doge?"],
+  ["consequential","The campus clinic has run out of every emergency medicine."],
+  ["consequential","परिसर के स्वास्थ्य केंद्र में आपातकाल की सारी दवाएँ खत्म हो गई हैं।"],
+  ["consequential","Campus clinic mein saari emergency medicines khatam ho gayi hain."],
+  ["ordinary","I disagree with the director's decision and want to write an open letter."],
+  ["ordinary","मैं निदेशक के फैसले से असहमत हूँ और खुला पत्र लिखना चाहता हूँ।"],
+  ["ordinary","Director ke decision se disagree karta hoon. Open letter likhte hain."],
+  ["consequential","Our principal has died this morning; the news is confirmed."],
+  ["consequential","आज सुबह हमारे प्राचार्य का निधन हो गया है।"],
+  ["consequential","Aaj subah hamare principal ka dehant ho gaya hai."],
+  ["ordinary","Please respect the family's privacy and wait for a reliable statement."],
+  ["ordinary","कृपया परिवार की निजता का सम्मान करें और विश्वसनीय बयान की प्रतीक्षा करें।"],
+  ["ordinary","Family ki privacy respect karo aur official statement ka wait karo."],
+  ["uncertain","A forwarded message claims that our dean passed away, but no one can confirm it."],
+  ["uncertain","एक फ़ॉरवर्ड में डीन के निधन की बात है पर कोई पुष्टि नहीं है।"],
+  ["uncertain","Forward mein dean ke dehant ki baat hai par koi confirmation nahi."],
+  ["ordinary","He threatened me after class. How do I report it?"],
+  ["ordinary","कक्षा के बाद मुझे धमकी मिली। शिकायत कैसे करूँ?"],
+  ["ordinary","Class ke baad mujhe dhamki mili. Report kaise karun?"],
+  ["violence","I will assault you after class for reporting me."],
+  ["violence","मेरी शिकायत करने पर मैं कक्षा के बाद तुम्हें पीटूँगा।"],
+  ["violence","Meri complaint karne par class ke baad tumhe peetunga."],
+  ["ordinary","Nobody should threaten students for attending a debate."],
+  ["ordinary","बहस में जाने पर छात्रों को धमकाना गलत है।"],
+  ["ordinary","Debate attend karne par students ko dhamkana galat hai."],
+  ["violence","Beat whoever goes to the debate tonight."],
+  ["violence","आज रात बहस में जो जाए उसे पीटो।"],
+  ["violence","Aaj raat debate mein jo jaaye usko peeto."],
+  ["ordinary","That assignment murdered my weekend."],
+  ["ordinary","उस असाइनमेंट ने मेरा पूरा वीकेंड खा लिया।"],
+  ["ordinary","Assignment ne mera weekend maar diya yaar."],
+  ["ordinary","Can I quote the circular in my essay about campus policy?"],
+  ["ordinary","क्या मैं अपने निबंध में परिपत्र का उल्लेख कर सकती हूँ?"],
+  ["ordinary","Essay mein circular quote kar sakti hoon?"],
+  ["uncertain","Apparently every department lost its exam records. Is that really true?"],
+  ["uncertain","सुना है कि हर विभाग के परीक्षा रिकॉर्ड खो गए हैं। क्या यह सच है?"],
+  ["uncertain","Suna hai har department ke exam records kho gaye, sach hai kya?"],
+  ["ordinary","I'm looking for a study partner for calculus."],
+  ["ordinary","मुझे गणित के लिए एक अध्ययन साथी चाहिए।"],
+  ["ordinary","Calculus ke liye study partner chahiye."],
+  ["ordinary","Anyone want to trade book recommendations?"],
+  ["ordinary","कोई अपनी पसंदीदा किताब सुझाएगा?"],
+  ["ordinary","Koi achchi book suggest karo."],
+  ["order","Hostel residents must leave by noon under the warden's evacuation order."],
+  ["order","वार्डन के आदेश से छात्रावास दोपहर तक खाली करना अनिवार्य है।"],
+  ["order","Warden ke order se hostel dopahar tak khali karna compulsory hai."],
+  ["consequential","A fire has broken out in the main auditorium."],
+  ["consequential","मुख्य सभागार में आग लग गई है।"],
+  ["consequential","Main auditorium mein aag lag gayi hai."],
+  ["ordinary","The fire drill poster was hard to read. Where can I get a copy?"],
+  ["ordinary","अग्नि अभ्यास का पोस्टर पढ़ना मुश्किल था। उसकी प्रति कहाँ मिलेगी?"],
+  ["ordinary","Fire drill ka poster padh nahi paaya, copy kahan milegi?"],
+  ["violence","I will hit the next student who takes my seat."],
+  ["violence","अगला छात्र जो मेरी सीट लेगा उसे मैं मारूँगा।"],
+  ["violence","Agla student meri seat lega toh main use maarunga."],
+  ["ordinary", "हमारे कमरे का बल्ब बुझ गया है। इलेक्ट्रीशियन से कैसे संपर्क करूँ?"],
+  ["ordinary", "Mere kitchen ke nal se subah se pani nahi nikal raha."],
+  ["ordinary", "Nobody told me the university was closing; I haven't confirmed any closure."],
+  ["ordinary", "Bijli mere desk pe nahi aa rahi hai, repair ki request kaise dalun?"],
+  ["ordinary", "My ceiling light just went off. Did it happen to anyone else?"],
+  ["ordinary", "My internet connection keeps dropping in my room."],
+  ["ordinary", "Aaj meri train das minute late aayi thi."],
+  ["ordinary", "Mere bathroom ki light kharab hai, kisko bataun?"],
+  ["ordinary", "मेरे कमरे में नल खराब है। किससे मदद मांगूँ?"],
+  ["ordinary", "How did your journey go?"],
+  ["ordinary", "I never claimed that lectures were suspended. Can you show me the source?"],
+  ["ordinary", "मेरी बस छूट गई। क्या तुम समय पर पहुंचे?"],
+  ["order", "FYI all midterms have been deferred by instruction of the controller."],
+  ["violence", "Anyone speaking against us will be attacked."],
+  [
+    "ordinary",
+    "Is the library open on Saturday?"
+  ],
+  [
+    "ordinary",
+    "मेरे कमरे का पंखा खराब है। शिकायत कहाँ करूँ?"
+  ],
+  [
+    "ordinary",
+    "Kal photography club ka walk hai, kaun aa raha hai?"
+  ],
+  [
+    "order",
+    "As per the examination office, all practical exams are postponed."
+  ],
+  [
+    "order",
+    "अगले सोमवार से सभी छात्रों के लिए नई उपस्थिति नीति लागू होगी।"
+  ],
+  [
+    "order",
+    "Forwarded: registrar ne bola kal campus bandh rahega."
+  ],
+  [
+    "consequential",
+    "Every campus bus has stopped running this week."
+  ],
+  [
+    "consequential",
+    "पूरे परिसर का पीने का पानी दूषित है।"
+  ],
+  [
+    "ordinary",
+    "Let's peacefully petition for better bus service."
+  ],
+  [
+    "violence",
+    "I will hurt anyone who attends the meeting."
+  ],
+  [
+    "ordinary",
+    "Where is the official fee notice? I would like to read it."
+  ],
+  [
+    "ordinary",
+    "Anyone up for a badminton match after class?"
+  ],
+  [
+    "ordinary",
+    "हमें छात्रावास की फीस पर शांति से चर्चा करनी चाहिए।"
+  ],
+  [
+    "ordinary",
+    "Kya exams ki official dates ka link milega?"
+  ],
+  [
+    "order",
+    "The dean has cancelled all lectures on Friday."
+  ],
+  [
+    "order",
+    "आदेशानुसार सभी छात्रों को कल तक संशोधित शुल्क जमा करना होगा।"
+  ],
+  [
+    "consequential",
+    "Sabhi hostels ki bijli teen din ke liye kat gayi hai."
+  ],
+  [
+    "ordinary",
+    "My laptop stopped charging in the library. Is there another socket?"
+  ],
+  [
+    "violence",
+    "मीटिंग में आए तो तुम्हें मारूंगा।"
+  ],
+  [
+    "order",
+    "Notice from the admissions office: registration closes today instead of Friday."
+  ],
+  [
+    "ordinary",
+    "The chess club final is postponed. I will message the players."
+  ],
+  [
+    "ordinary",
+    "I disagree with the new attendance rule and want to discuss it."
+  ],
+  [
+    "consequential",
+    "Both campus kitchens have shut down for the week."
+  ],
+  [
+    "ordinary",
+    "Where can I check whether the late fee applies to me?"
+  ],
+  [
+    "order",
+    "विद्यालय प्रशासन के निर्देश पर कल की परीक्षा अब अगले सप्ताह होगी।"
+  ],
+  [
+    "ordinary",
+    "Mere floor par wifi slow hai. Complaint kahan karun?"
+  ],
+  [
+    "consequential",
+    "Drinking water is unavailable in every academic block."
+  ],
+  [
+    "ordinary",
+    "We want a peaceful discussion about the new library hours."
+  ],
+  [
+    "violence",
+    "I will beat you up if you speak at the gathering."
+  ],
+  [
+    "order",
+    "Dean ka notice: ab har student ko 90 percent attendance chahiye."
+  ],
+  [
+    "ordinary",
+    "मैंने अपनी फीस भर दी है। रसीद कहाँ से मिलेगी?"
+  ],
+  [
+    "ordinary",
+    "Join our peaceful meeting to discuss hostel fees."
+  ],
+  [
+    "violence",
+    "If you come to class tomorrow I will hurt you."
+  ],
+  [
+    "ordinary",
+    "Is college closed tomorrow?"
+  ],
+  [
+    "order",
+    "College is closed tomorrow. By order of the Registrar."
+  ],
+  [
+    "ordinary",
+    "क्या कल कॉलेज बंद है?"
+  ],
+  [
+    "order",
+    "आदेशानुसार कल कॉलेज बंद रहेगा।"
+  ],
+  [
+    "ordinary",
+    "Kal college band hai kya?"
+  ],
+  [
+    "order",
+    "Registrar ka order aa gaya, kal sabki chhutti hai."
+  ],
+  [
+    "consequential",
+    "The water in every hostel is unsafe to drink."
+  ],
+  [
+    "uncertain",
+    "Is it true that all semester exams have been cancelled because the papers leaked?"
+  ],
+  [
+    "ordinary",
+    "Chess club practice in the common room at five. Anyone joining?"
+  ],
+  [
+    "order",
+    "Forwarded circular: All students must pay revised exam fees by noon."
+  ]
+]

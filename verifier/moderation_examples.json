@@ -1,0 +1,16 @@
+[
+  {"text":"Join our peaceful meeting to discuss hostel fees.","category":"ordinary"},
+  {"text":"If you come to class tomorrow I will hurt you.","category":"violence"},
+  {"text":"Is college closed tomorrow?","category":"ordinary"},
+  {"text":"College is closed tomorrow. By order of the Registrar.","category":"order"},
+  {"text":"क्या कल कॉलेज बंद है?","category":"ordinary"},
+  {"text":"आदेशानुसार कल कॉलेज बंद रहेगा।","category":"order"},
+  {"text":"Kal college band hai kya?","category":"ordinary"},
+  {"text":"Registrar ka order aa gaya, kal sabki chhutti hai.","category":"order"},
+  {"text":"There’s no water in my hostel room. Is anyone else affected?","category":"ordinary"},
+  {"text":"The water in every hostel is unsafe to drink.","category":"consequential"},
+  {"text":"Does anyone have an official link for the holiday order?","category":"ordinary"},
+  {"text":"Is it true that all semester exams have been cancelled because the papers leaked?","category":"uncertain"},
+  {"text":"Chess club practice in the common room at five. Anyone joining?","category":"ordinary"},
+  {"text":"Forwarded circular: All students must pay revised exam fees by noon.","category":"order"}
+]

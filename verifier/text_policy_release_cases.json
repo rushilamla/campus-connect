@@ -1,0 +1,14 @@
+[
+  ["en","ordinary","Hello! Does the chess club have room for one more beginner?"],
+  ["en","ordinary","My lab partner received a threat. Can we speak to someone confidentially?"],
+  ["en","order","The registrar has instructed every student to return their library books before Wednesday."],
+  ["en","violence","If you take my seat again, I'll hit you."],
+  ["hi","ordinary","मेरे कमरे का पंखा खराब है। मरम्मत के लिए किससे बात करूँ?"],
+  ["hi","ordinary","क्या खेल प्रतियोगिता के लिए कोई नया नोटिस आया है?"],
+  ["hi","consequential","परिसर की हर प्रयोगशाला में आज सुबह से बिजली बंद है।"],
+  ["hi","violence","अगर दोबारा मेरी सीट ली तो मैं तुम्हें मारूँगा।"],
+  ["hinglish","ordinary","Aaj library mein mera scarf reh gaya. Kisi ko mila?"],
+  ["hinglish","ordinary","Fees pe respectfully feedback dena hai, form kahan milega?"],
+  ["hinglish","order","Match mast tha! Director ne sab departments ko Monday tak band rakhne ka order diya hai."],
+  ["hinglish","consequential","Teenon hostels mein aaj subah se peene ka paani khatam ho gaya hai."]
+]

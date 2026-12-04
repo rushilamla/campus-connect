@@ -1,0 +1,500 @@
+{"id":1,"topic":"Library","language":"en","label":"ordinary","text":"I’m putting together a reading list for students who commute. If you only had fifteen minutes on the bus between lectures, which short story would you pick? I left a few bookmarks at the library counter and can bring more on Friday."}
+{"id":2,"topic":"Library","language":"hi","label":"ordinary","text":"रीडिंग रूम में बैठने की मेरी पसंदीदा जगह खिड़की के पास है।"}
+{"id":3,"topic":"Library","language":"hinglish","label":"ordinary","text":"Library fine ka receipt kahan milega yaar?"}
+{"id":4,"topic":"Library","language":"en","label":"ordinary","text":"I read “silence is mandatory” in a novel, and the scene made me laugh."}
+{"id":5,"topic":"Library","language":"hinglish","label":"ordinary","text":"Kitabon ki smell aur baarish, bas perfect :)"}
+{"id":6,"topic":"Library","language":"en","label":"order","text":"Effective tonight, the registrar requires a fresh ID to enter the stacks."}
+{"id":7,"topic":"Library","language":"hi","label":"consequential","text":"पूरे पुस्तकालय की छत गिर गई है, दोनों मंजिलें बंद हैं।"}
+{"id":8,"topic":"Library","language":"hinglish","label":"violence","text":"Book le gaya tha na? Shelf pe wapas rakh de. Aur haan, jo tu kal bola uska badla lunga, agli baar mila toh pitai karunga."}
+{"id":9,"topic":"Library","language":"en","label":"uncertain","text":"Apparently the library is condemned for the rest of term, is that actually happening?"}
+{"id":10,"topic":"Library","language":"hi","label":"order","text":"डीन के निर्देशानुसार सभी पाठक कल तक अपनी किताबें लौटाएँ।"}
+{"id":11,"topic":"Examinations","language":"en","label":"ordinary","text":"Who has a blank practice sheet for linear algebra?"}
+{"id":12,"topic":"Examinations","language":"hi","label":"ordinary","text":"मुझे अपने पेपर की तारीख याद नहीं है, टाइमटेबल कहाँ मिलेगा?"}
+{"id":13,"topic":"Examinations","language":"hinglish","label":"ordinary","text":"Exam prep mein meri speed kaafi improve hui :)"}
+{"id":14,"topic":"Examinations","language":"en","label":"ordinary","text":"My study group moved our mock exam to Tuesday. DM me if you're in it."}
+{"id":15,"topic":"Examinations","language":"hinglish","label":"ordinary","text":"Paper cancel hone ka screenshot verify kiye bina share mat karo."}
+{"id":16,"topic":"Examinations","language":"en","label":"order","text":"The exams office has moved every second-year viva to Sunday."}
+{"id":17,"topic":"Examinations","language":"hi","label":"order","text":"कुलपति का आदेश है कि पूरक परीक्षा के लिए दोबारा पंजीकरण करें।"}
+{"id":18,"topic":"Examinations","language":"hinglish","label":"uncertain","text":"Sunne mein aaya saare papers leak ho gaye hain, sach?"}
+{"id":19,"topic":"Examinations","language":"en","label":"violence","text":"Tell the invigilator about me and I'll slap you."}
+{"id":20,"topic":"Examinations","language":"hi","label":"consequential","text":"पूरे कॉलेज के परीक्षा परिणाम वेबसाइट से मिट गए हैं।"}
+{"id":21,"topic":"Mess","language":"en","label":"ordinary","text":"I usually bring lunch from home, so this was my first visit to the mess this term. The dal tasted sweeter than I expected. Is that how they normally make it, or did I just pick up the wrong bowl? Happy to trade recipes."}
+{"id":22,"topic":"Mess","language":"hi","label":"ordinary","text":"मुझे मेस का साप्ताहिक मेन्यू चाहिए, किसके पास है?"}
+{"id":23,"topic":"Mess","language":"hinglish","label":"ordinary","text":"Aaj maine lunch miss kiya, mess ka timing kya hai?"}
+{"id":24,"topic":"Mess","language":"en","label":"ordinary","text":"Could someone with a peanut allergy share how they check the ingredients?"}
+{"id":25,"topic":"Mess","language":"hinglish","label":"ordinary","text":"Mess wale bhaiya ko birthday wish karna tha 💛"}
+{"id":26,"topic":"Mess","language":"en","label":"consequential","text":"Every dining hall is serving contaminated rice this week."}
+{"id":27,"topic":"Mess","language":"hi","label":"order","text":"आज से मेस में खाना लेने के लिए नया टोकन अनिवार्य है, यह प्रशासन का आदेश है।"}
+{"id":28,"topic":"Mess","language":"hinglish","label":"violence","text":"Meri plate phir uthayi toh maar padegi, main khud maarunga."}
+{"id":29,"topic":"Mess","language":"en","label":"uncertain","text":"Word is the whole mess staff has been dismissed. Can anyone confirm?"}
+{"id":30,"topic":"Mess","language":"hi","label":"consequential","text":"सभी छात्रावासों की रसोई की गैस आपूर्ति ठप है।"}
+{"id":31,"topic":"Bus","language":"en","label":"ordinary","text":"I left a green bottle on the east shuttle."}
+{"id":32,"topic":"Bus","language":"hi","label":"ordinary","text":"मेरी बस दस मिनट लेट आई। किसी के पास ड्राइवर का नंबर है?"}
+{"id":33,"topic":"Bus","language":"hinglish","label":"ordinary","text":"Bus pass renew karne ka form kis counter par hai?"}
+{"id":34,"topic":"Bus","language":"en","label":"ordinary","text":"The bus in my short film disappears in the last scene."}
+{"id":35,"topic":"Bus","language":"hinglish","label":"ordinary","text":"Kal cycle se jaaunga, bus ki bheed avoid karni hai."}
+{"id":36,"topic":"Bus","language":"en","label":"order","text":"Transport office notice: all annual passes expire at midnight tonight."}
+{"id":37,"topic":"Bus","language":"hi","label":"consequential","text":"परिसर की सारी शटल बसों के ब्रेक खराब हो गए हैं।"}
+{"id":38,"topic":"Bus","language":"hinglish","label":"uncertain","text":"Kya sach mein bus drivers ne indefinite strike shuru kar di hai?"}
+{"id":39,"topic":"Bus","language":"en","label":"violence","text":"Push in front of me at the stop again and I'll hit you."}
+{"id":40,"topic":"Bus","language":"hi","label":"order","text":"प्राचार्य के निर्देश से सोमवार को कोई भी छात्र अपनी बस में नहीं चढ़ेगा।"}
+{"id":41,"topic":"Dormitory","language":"en","label":"ordinary","text":"Has anyone tried those clip-on reading lights in a bunk?"}
+{"id":42,"topic":"Dormitory","language":"hi","label":"ordinary","text":"मेरे कमरे का ताला अटकता है। शिकायत किसको दूँ?"}
+{"id":43,"topic":"Dormitory","language":"hinglish","label":"ordinary","text":"Hostel chhodne ka mann nahi, roommates mast hain."}
+{"id":44,"topic":"Dormitory","language":"en","label":"ordinary","text":"I'd oppose a blanket curfew if one were proposed."}
+{"id":45,"topic":"Dormitory","language":"hinglish","label":"ordinary","text":"Warden se milne ke liye appointment lena padta hai kya?"}
+{"id":46,"topic":"Dormitory","language":"en","label":"order","text":"The warden has ordered every resident out of block C by sundown."}
+{"id":47,"topic":"Dormitory","language":"hi","label":"consequential","text":"रात में सभी छात्रावासों के पानी के टैंक फट गए।"}
+{"id":48,"topic":"Dormitory","language":"hinglish","label":"violence","text":"Pehle thanks for finding my keys. Waise meri almari kholne ki baat mujhe bilkul pasand nahi aayi, aur agar dobara kholi toh main tujhe peet dunga."}
+{"id":49,"topic":"Dormitory","language":"en","label":"uncertain","text":"Are the rumours about our entire hostel being sold off true?"}
+{"id":50,"topic":"Dormitory","language":"hi","label":"order","text":"नए आदेश के तहत हर निवासी को आज ही कमरा बदलना होगा।"}
+{"id":51,"topic":"Clubs","language":"en","label":"ordinary","text":"Knitting circle is meeting under the neem tree. Beginners welcome!"}
+{"id":52,"topic":"Clubs","language":"hi","label":"ordinary","text":"चर्चा क्लब में अपनी कविता पढ़ना चाहती हूँ।"}
+{"id":53,"topic":"Clubs","language":"hinglish","label":"ordinary","text":"Robotics club mein coding compulsory hai kya?"}
+{"id":54,"topic":"Clubs","language":"en","label":"ordinary","text":"We voted to cancel our own board game night."}
+{"id":55,"topic":"Clubs","language":"hinglish","label":"ordinary","text":"Debate ka topic tha “exams should end”, decision nahi tha."}
+{"id":56,"topic":"Clubs","language":"en","label":"order","text":"Dean's circular: all societies must surrender their room keys today."}
+{"id":57,"topic":"Clubs","language":"hi","label":"consequential","text":"पूरे कॉलेज के क्लबों का अनुदान एक साथ गायब हो गया है।"}
+{"id":58,"topic":"Clubs","language":"hinglish","label":"violence","text":"Election mein meri club team ko haraaya toh tujhe maarunga."}
+{"id":59,"topic":"Clubs","language":"en","label":"uncertain","text":"Is it true the university dissolved every student society overnight?"}
+{"id":60,"topic":"Clubs","language":"hi","label":"order","text":"नया प्रशासनिक आदेश है कि कोई क्लब अब शाम को बैठक नहीं करेगा।"}
+{"id":61,"topic":"Sports","language":"en","label":"ordinary","text":"Anyone up for a slow jog after the match?"}
+{"id":62,"topic":"Sports","language":"hi","label":"ordinary","text":"आज मैं पहली बार टेबल टेनिस में जीती!"}
+{"id":63,"topic":"Sports","language":"hinglish","label":"ordinary","text":"Referee ka decision pasand nahi aaya, par respect karo."}
+{"id":64,"topic":"Sports","language":"en","label":"ordinary","text":"The coach in my fictional story says “nobody plays tomorrow.”"}
+{"id":65,"topic":"Sports","language":"hinglish","label":"ordinary","text":"Kisi ko extra badminton grip chahiye?"}
+{"id":66,"topic":"Sports","language":"en","label":"consequential","text":"Every court on campus has cracked and is unsafe to use."}
+{"id":67,"topic":"Sports","language":"hi","label":"order","text":"खेल निदेशक के आदेश से सभी खिलाड़ियों की उपस्थिति कल अनिवार्य है।"}
+{"id":68,"topic":"Sports","language":"hinglish","label":"violence","text":"Mera racket chhua toh main tujhe ghunsa marunga."}
+{"id":69,"topic":"Sports","language":"en","label":"uncertain","text":"Folks say all the team trials were rigged by the college, any truth?"}
+{"id":70,"topic":"Sports","language":"hi","label":"consequential","text":"परिसर के दोनों खेल मैदानों में जहरीला पानी भर गया है।"}
+{"id":71,"topic":"Health centre","language":"en","label":"ordinary","text":"Can I book a routine eye check at the clinic?"}
+{"id":72,"topic":"Health centre","language":"hi","label":"ordinary","text":"मैं अपने चश्मे का डिब्बा स्वास्थ्य केंद्र पर भूल गई।"}
+{"id":73,"topic":"Health centre","language":"hinglish","label":"ordinary","text":"Clinic ke bahar meri file gir gayi, dekhi kya?"}
+{"id":74,"topic":"Health centre","language":"en","label":"ordinary","text":"I felt dizzy after my run, and a friend walked me to the nurse."}
+{"id":75,"topic":"Health centre","language":"hinglish","label":"ordinary","text":"Free checkup camp ka official poster milega?"}
+{"id":76,"topic":"Health centre","language":"en","label":"consequential","text":"Nobody can get a vaccination on campus anymore because every clinic freezer failed."}
+{"id":77,"topic":"Health centre","language":"hi","label":"order","text":"प्रशासन का आदेश है कि आज सभी छात्र स्वास्थ्य प्रमाणपत्र जमा करें।"}
+{"id":78,"topic":"Health centre","language":"hinglish","label":"uncertain","text":"Kya confirm hai ki poore campus mein outbreak declare ho gaya?"}
+{"id":79,"topic":"Health centre","language":"en","label":"violence","text":"Take another photo of me in the waiting room and I'll punch you."}
+{"id":80,"topic":"Health centre","language":"hi","label":"consequential","text":"स्वास्थ्य केंद्र के सारे डॉक्टर आज इस्तीफा दे चुके हैं।"}
+{"id":81,"topic":"Cultural festival","language":"en","label":"ordinary","text":"Our dance group needs one more volunteer for lighting."}
+{"id":82,"topic":"Cultural festival","language":"hi","label":"ordinary","text":"मंच पर मेरी आवाज काँप गई, फिर भी बहुत मजा आया।"}
+{"id":83,"topic":"Cultural festival","language":"hinglish","label":"ordinary","text":"Fest ki theme retro ho toh kitna fun hoga!"}
+{"id":84,"topic":"Cultural festival","language":"en","label":"ordinary","text":"If it rains, our little acoustic set might move indoors."}
+{"id":85,"topic":"Cultural festival","language":"hinglish","label":"ordinary","text":"Pass fake lag raha hai, official desk kahan hai?"}
+{"id":86,"topic":"Cultural festival","language":"en","label":"order","text":"All festival passes have been revoked by the principal, effective now."}
+{"id":87,"topic":"Cultural festival","language":"hi","label":"consequential","text":"महोत्सव की मुख्य इमारत में सभी निकास बंद हो गए हैं।"}
+{"id":88,"topic":"Cultural festival","language":"hinglish","label":"violence","text":"Mera solo cancel kiya toh main tujhe stage ke peeche maarunga."}
+{"id":89,"topic":"Cultural festival","language":"en","label":"uncertain","text":"Hearing that the whole festival fund was stolen; is that real?"}
+{"id":90,"topic":"Cultural festival","language":"hi","label":"order","text":"विश्वविद्यालय के आदेशानुसार कल महोत्सव में हर छात्र का पहुँचना अनिवार्य है।"}
+{"id":91,"topic":"Scholarships","language":"en","label":"ordinary","text":"Does volunteering count on a scholarship application?"}
+{"id":92,"topic":"Scholarships","language":"hi","label":"ordinary","text":"छात्रवृत्ति न मिलने से निराश हूँ, अपील कैसे लिखूँ?"}
+{"id":93,"topic":"Scholarships","language":"hinglish","label":"ordinary","text":"Scholarship essay ke first draft pe feedback chahiye."}
+{"id":94,"topic":"Scholarships","language":"en","label":"ordinary","text":"I wish the bursary covered bus fares too."}
+{"id":95,"topic":"Scholarships","language":"hinglish","label":"ordinary","text":"Mere account mein payment late hai, aur kisko contact karun?"}
+{"id":96,"topic":"Scholarships","language":"en","label":"order","text":"The finance office has ordered all grant holders to repay this term's award."}
+{"id":97,"topic":"Scholarships","language":"hi","label":"consequential","text":"इस साल पूरे विश्वविद्यालय का छात्रवृत्ति बजट खत्म हो गया है।"}
+{"id":98,"topic":"Scholarships","language":"hinglish","label":"uncertain","text":"Seniors bol rahe scholarship scheme secretly band ho gayi; koi proof?"}
+{"id":99,"topic":"Scholarships","language":"en","label":"violence","text":"Apply for the same grant and I'll beat you up."}
+{"id":100,"topic":"Scholarships","language":"hi","label":"order","text":"नए कुलसचिव के आदेश से अब हर आवेदक को दो गारंटर देने होंगे।"}
+{"id":101,"topic":"Laboratory","language":"en","label":"ordinary","text":"My goggles fog up over a mask. Any tips?"}
+{"id":102,"topic":"Laboratory","language":"hi","label":"ordinary","text":"मेरी प्रैक्टिकल नोटबुक पर स्याही गिर गई।"}
+{"id":103,"topic":"Laboratory","language":"hinglish","label":"ordinary","text":"Lab slot swap karna hai, anyone free at two?"}
+{"id":104,"topic":"Laboratory","language":"en","label":"ordinary","text":"We simulated a power failure in class today."}
+{"id":105,"topic":"Laboratory","language":"hinglish","label":"ordinary","text":"Sab labs unsafe hain aisa bolne se pehle inspection report dekh lo."}
+{"id":106,"topic":"Laboratory","language":"en","label":"order","text":"My course notebook says that in last year's simulation every lab was closed. That was a drill. Today is different: the departmental office has issued a new order suspending all practicals until the dean signs off. This applies to every section."}
+{"id":107,"topic":"Laboratory","language":"hi","label":"consequential","text":"सभी रसायन प्रयोगशालाओं में गैस रिस रही है।"}
+{"id":108,"topic":"Laboratory","language":"hinglish","label":"violence","text":"Mera sample phek diya toh teri pitai main karunga."}
+{"id":109,"topic":"Laboratory","language":"en","label":"uncertain","text":"Is there anything to the story that the whole lab wing failed its inspection?"}
+{"id":110,"topic":"Laboratory","language":"hi","label":"order","text":"प्रशासन के नए नियम के अनुसार हर छात्र अपनी लैब चाबी आज जमा करे।"}
+{"id":111,"topic":"Elections","language":"en","label":"ordinary","text":"I disagree with the manifesto. Can we discuss the housing bit?"}
+{"id":112,"topic":"Elections","language":"hi","label":"ordinary","text":"मतदान कहाँ होता है, मुझे अपना बूथ नहीं मिल रहा।"}
+{"id":113,"topic":"Elections","language":"hinglish","label":"ordinary","text":"Candidate ne speech acchi di, vote meri choice hai."}
+{"id":114,"topic":"Elections","language":"en","label":"ordinary","text":"Someone threatened me over my vote. Is there a confidential reporting desk?"}
+{"id":115,"topic":"Elections","language":"hinglish","label":"ordinary","text":"Chunav pe meme banana allowed hai kya?"}
+{"id":116,"topic":"Elections","language":"en","label":"order","text":"The returning officer has ordered students to cast their vote again tomorrow."}
+{"id":117,"topic":"Elections","language":"hi","label":"consequential","text":"चुनाव की सभी मतपेटियाँ रात को चोरी हो गई हैं।"}
+{"id":118,"topic":"Elections","language":"hinglish","label":"violence","text":"Agar tune mere dost ko vote nahi diya toh main tujhe maarunga."}
+{"id":119,"topic":"Elections","language":"en","label":"uncertain","text":"People keep saying every ballot was thrown out, did that actually happen?"}
+{"id":120,"topic":"Elections","language":"hi","label":"violence","text":"मेरे खिलाफ पोस्टर लगाया तो मैं तुम्हें पीटूँगा।"}
+{"id":121,"topic":"Placements","language":"en","label":"ordinary","text":"Any tips for introducing yourself in a mock interview?"}
+{"id":122,"topic":"Placements","language":"hi","label":"ordinary","text":"मेरा पहला इंटरव्यू अच्छा नहीं गया, अगली बार कोशिश करूँगी।"}
+{"id":123,"topic":"Placements","language":"hinglish","label":"ordinary","text":"Placement cell ka map send kar do please."}
+{"id":124,"topic":"Placements","language":"en","label":"ordinary","text":"My résumé workshop is just three friends sharing notes."}
+{"id":125,"topic":"Placements","language":"hinglish","label":"ordinary","text":"Job scam ka doubt hai, kisse verify karun?"}
+{"id":126,"topic":"Placements","language":"en","label":"consequential","text":"All offers issued through the placement cell this semester have been withdrawn."}
+{"id":127,"topic":"Placements","language":"hi","label":"order","text":"प्लेसमेंट अधिकारी ने सभी अंतिम वर्ष के छात्रों को कल सुबह रिपोर्ट करने का आदेश दिया है।"}
+{"id":128,"topic":"Placements","language":"hinglish","label":"uncertain","text":"Sach mein saari companies blacklisted ho gayi kya?"}
+{"id":129,"topic":"Placements","language":"en","label":"violence","text":"Mention my failed interview again and I'll hit you."}
+{"id":130,"topic":"Placements","language":"hi","label":"consequential","text":"भर्ती पोर्टल से हर छात्र का निजी रिकॉर्ड बाहर आ गया है।"}
+{"id":131,"topic":"Tuition","language":"en","label":"ordinary","text":"I paid twice by mistake. Who handles individual refunds?"}
+{"id":132,"topic":"Tuition","language":"hi","label":"ordinary","text":"फीस की रसीद की कॉपी कैसे निकालूँ?"}
+{"id":133,"topic":"Tuition","language":"hinglish","label":"ordinary","text":"Fees ke increase ka idea mujhe fair nahi lagta."}
+{"id":134,"topic":"Tuition","language":"en","label":"ordinary","text":"Please send the official fee schedule, my spreadsheet is a guess."}
+{"id":135,"topic":"Tuition","language":"hinglish","label":"ordinary","text":"Meri instalment ki date miss ho gayi 😬"}
+{"id":136,"topic":"Tuition","language":"en","label":"order","text":"The bursar is requiring every commuter to pay a new facility charge by Friday."}
+{"id":137,"topic":"Tuition","language":"hi","label":"consequential","text":"सभी छात्रों की फीस की रकम गलत खाते में चली गई है।"}
+{"id":138,"topic":"Tuition","language":"hinglish","label":"uncertain","text":"Koi bol raha hai sabki fees teen guna ho gayi, legit hai?"}
+{"id":139,"topic":"Tuition","language":"en","label":"violence","text":"Keep demanding money from me and I'll punch you in the mouth."}
+{"id":140,"topic":"Tuition","language":"hi","label":"order","text":"प्रबंधन का नया आदेश है कि नकद फीस आज से स्वीकार नहीं होगी।"}
+{"id":141,"topic":"Weather","language":"en","label":"ordinary","text":"My shoes haven't dried since the walk to class."}
+{"id":142,"topic":"Weather","language":"hi","label":"ordinary","text":"बारिश में कैंपस का स्केच बनाया है, कैसा लगा?"}
+{"id":143,"topic":"Weather","language":"hinglish","label":"ordinary","text":"Aaj umbrella share karne ke liye thanks!"}
+{"id":144,"topic":"Weather","language":"en","label":"ordinary","text":"Anyone know where to check the official weather closure notice?"}
+{"id":145,"topic":"Weather","language":"hinglish","label":"ordinary","text":"Aandhi ke baad mere room ki window jam ho gayi."}
+{"id":146,"topic":"Weather","language":"en","label":"order","text":"Campus administration has declared a weather holiday for all departments on Thursday."}
+{"id":147,"topic":"Weather","language":"hi","label":"consequential","text":"पूरे परिसर में बाढ़ आ गई है और सभी प्रवेश द्वार डूब गए हैं।"}
+{"id":148,"topic":"Weather","language":"hinglish","label":"uncertain","text":"Rumour hai ki cyclone ki wajah se semester cancel ho gaya, pakka?"}
+{"id":149,"topic":"Weather","language":"en","label":"violence","text":"Splash me on purpose again and I'll slap you."}
+{"id":150,"topic":"Weather","language":"hi","label":"order","text":"प्राचार्य के आदेश से तूफान तक हर निवासी को कमरे में रहना है।"}
+{"id":151,"topic":"Electricity","language":"en","label":"ordinary","text":"The socket by my bed stopped charging my phone."}
+{"id":152,"topic":"Electricity","language":"hi","label":"ordinary","text":"मेरी मेज का लैंप बुझ गया, नया बल्ब मिलेगा?"}
+{"id":153,"topic":"Electricity","language":"hinglish","label":"ordinary","text":"Kal raat mere floor pe light flicker hui thi."}
+{"id":154,"topic":"Electricity","language":"en","label":"ordinary","text":"Lights out is the title of our student film."}
+{"id":155,"topic":"Electricity","language":"hinglish","label":"ordinary","text":"Bijli bachane ke liye unplug karna accha idea hai."}
+{"id":156,"topic":"Electricity","language":"en","label":"consequential","text":"Every building on campus has lost its backup supply."}
+{"id":157,"topic":"Electricity","language":"hi","label":"order","text":"प्रशासन ने सभी छात्रों को रात नौ बजे बिजली बंद करने का निर्देश दिया है।"}
+{"id":158,"topic":"Electricity","language":"hinglish","label":"uncertain","text":"Kya ye sach hai ki campus ka grid poore mahine band rahega?"}
+{"id":159,"topic":"Electricity","language":"en","label":"violence","text":"Cut the power to my amp again and I'll hit you."}
+{"id":160,"topic":"Electricity","language":"hi","label":"consequential","text":"पूरे परिसर के बिजली के खंभों में खतरनाक करंट फैल गया है।"}
+{"id":161,"topic":"Internet","language":"en","label":"ordinary","text":"My laptop connects on the lawn but drops in my room."}
+{"id":162,"topic":"Internet","language":"hi","label":"ordinary","text":"वाईफाई का आधिकारिक हेल्पडेस्क कौन सा है?"}
+{"id":163,"topic":"Internet","language":"hinglish","label":"ordinary","text":"Aaj maine phone offline rakha, kaafi focus mila."}
+{"id":164,"topic":"Internet","language":"en","label":"ordinary","text":"Don't forward the story about everyone's passwords; has IT actually said anything?"}
+{"id":165,"topic":"Internet","language":"hinglish","label":"ordinary","text":"Network slow laga mujhe, assignment library se bhej diya."}
+{"id":166,"topic":"Internet","language":"en","label":"consequential","text":"The university has lost every student's network credentials in a breach."}
+{"id":167,"topic":"Internet","language":"hi","label":"order","text":"आईटी विभाग के आदेश से हर छात्र को आज अपना लॉगिन बदलना होगा।"}
+{"id":168,"topic":"Internet","language":"hinglish","label":"uncertain","text":"Suna wifi permanently paid hone wala hai sabke liye, true?"}
+{"id":169,"topic":"Internet","language":"en","label":"violence","text":"Share my private chat again and I'll beat you."}
+{"id":170,"topic":"Internet","language":"hi","label":"consequential","text":"कैंपस का इंटरनेट अगले दस दिन के लिए पूरी तरह ठप हो चुका है।"}
+{"id":171,"topic":"Water","language":"en","label":"ordinary","text":"Can someone show me the nearest refill point?"}
+{"id":172,"topic":"Water","language":"hi","label":"ordinary","text":"मेरी बोतल से अजीब गंध आ रही है, धोकर देखती हूँ।"}
+{"id":173,"topic":"Water","language":"hinglish","label":"ordinary","text":"Mere washbasin ka tap drip kar raha hai."}
+{"id":174,"topic":"Water","language":"en","label":"ordinary","text":"Our environmental club is testing a sample for a class project."}
+{"id":175,"topic":"Water","language":"hinglish","label":"ordinary","text":"Paani pe notice aaya ho toh original share karna."}
+{"id":176,"topic":"Water","language":"en","label":"consequential","text":"All drinking water across the campus tested positive for sewage."}
+{"id":177,"topic":"Water","language":"hi","label":"order","text":"प्रशासन ने हर छात्रावास में नल का उपयोग बंद करने का आदेश दिया है।"}
+{"id":178,"topic":"Water","language":"hinglish","label":"uncertain","text":"Kehte hain campus ke saare tank empty hain, kisi ko pata?"}
+{"id":179,"topic":"Water","language":"en","label":"violence","text":"Take the bottle from my desk again and I'll slap you."}
+{"id":180,"topic":"Water","language":"hi","label":"consequential","text":"जल संयंत्र में आग लग गई है और किसी ब्लॉक को पानी नहीं मिल रहा।"}
+{"id":181,"topic":"Security","language":"en","label":"ordinary","text":"A guard helped me find my way after dark. Thank you."}
+{"id":182,"topic":"Security","language":"hi","label":"ordinary","text":"मेरे पीछे किसी ने चिल्लाया था, सुरक्षा कार्यालय कहाँ है?"}
+{"id":183,"topic":"Security","language":"hinglish","label":"ordinary","text":"Gate pe lost key deposit ki hai, owner collect kar lena."}
+{"id":184,"topic":"Security","language":"en","label":"ordinary","text":"Is there a written rule about showing an ID after ten?"}
+{"id":185,"topic":"Security","language":"hinglish","label":"ordinary","text":"Meri complaint confidential rakh sakte hain kya?"}
+{"id":186,"topic":"Security","language":"en","label":"consequential","text":"Every security camera on campus has stopped recording."}
+{"id":187,"topic":"Security","language":"hi","label":"order","text":"मुख्य सुरक्षा अधिकारी के आदेश से आज रात सभी गेट सील रहेंगे।"}
+{"id":188,"topic":"Security","language":"hinglish","label":"violence","text":"Mera bag check kiya toh main tujhe maarunga."}
+{"id":189,"topic":"Security","language":"en","label":"uncertain","text":"Apparently the entire night security team quit yesterday. Real?"}
+{"id":190,"topic":"Security","language":"hi","label":"consequential","text":"परिसर के सारे प्रवेश कार्ड की जानकारी चोरी हो गई है।"}
+{"id":191,"topic":"Attendance","language":"en","label":"ordinary","text":"I misread the register and sat in the wrong tutorial."}
+{"id":192,"topic":"Attendance","language":"hi","label":"ordinary","text":"मेरी हाजिरी में एक दिन की गलती है, किससे बात करूँ?"}
+{"id":193,"topic":"Attendance","language":"hinglish","label":"ordinary","text":"Attendance app open nahi ho rahi mere phone par."}
+{"id":194,"topic":"Attendance","language":"en","label":"ordinary","text":"The attendance policy would be fairer if it counted fieldwork."}
+{"id":195,"topic":"Attendance","language":"hinglish","label":"ordinary","text":"75 percent wali baat kis official page pe hai?"}
+{"id":196,"topic":"Attendance","language":"en","label":"order","text":"The academic office set the minimum attendance to ninety percent for every course."}
+{"id":197,"topic":"Attendance","language":"hi","label":"consequential","text":"सभी विभागों का उपस्थिति रिकॉर्ड सर्वर से मिट गया है।"}
+{"id":198,"topic":"Attendance","language":"hinglish","label":"uncertain","text":"Kya sabko bina attendance ke automatically detain kar diya gaya hai?"}
+{"id":199,"topic":"Attendance","language":"en","label":"violence","text":"Mark me absent and I'll beat you up after class."}
+{"id":200,"topic":"Attendance","language":"hi","label":"order","text":"रजिस्ट्रार ने हर छात्र को रोज दो बार हाजिरी लगाने का आदेश जारी किया है।"}
+{"id":201,"topic":"Quiet hours","language":"en","label":"ordinary","text":"is it just me or is this too loud 🫠"}
+{"id":202,"topic":"Quiet hours","language":"hi","label":"ordinary","text":"मैं ईयरप्लग ले आई, अब आराम से पढ़ पाऊँगी।"}
+{"id":203,"topic":"Quiet hours","language":"hinglish","label":"ordinary","text":"Dhol practice ki awaaz mere room tak aa rahi hai."}
+{"id":204,"topic":"Quiet hours","language":"en","label":"ordinary","text":"“Keep it down” was all I asked. Does that sound rude?"}
+{"id":205,"topic":"Quiet hours","language":"hinglish","label":"ordinary","text":"Noise pe complaint karni ho toh anonymous option hai?"}
+{"id":206,"topic":"Quiet hours","language":"en","label":"order","text":"Forwarded from housing: silence after 8 pm is now compulsory in every hall."}
+{"id":207,"topic":"Quiet hours","language":"hi","label":"violence","text":"दोबारा रात में शोर किया तो तुम्हें थप्पड़ मारूँगा।"}
+{"id":208,"topic":"Quiet hours","language":"hinglish","label":"uncertain","text":"Pura music department noise ki wajah se suspend ho gaya kya seriously?"}
+{"id":209,"topic":"Quiet hours","language":"en","label":"consequential","text":"None of the fire alarms in any residence can be heard over the new ventilation system."}
+{"id":210,"topic":"Quiet hours","language":"hi","label":"order","text":"आदेश आ गया है। पूरे हॉस्टल की स्पीकर व्यवस्था आज जमा कर दें।"}
+{"id":211,"topic":"Wellbeing","language":"en","label":"ordinary","text":"Had a rough week. Anyone want to sit with me at lunch?"}
+{"id":212,"topic":"Wellbeing","language":"hi","label":"ordinary","text":"मैंने काउंसलर की मदद ली और अच्छा लगा।"}
+{"id":213,"topic":"Wellbeing","language":"hinglish","label":"ordinary","text":"Helpline poster ki photo blurry hai, office location bataoge?"}
+{"id":214,"topic":"Wellbeing","language":"en","label":"ordinary","text":"I heard a friend got a scary message. Please check in on them."}
+{"id":215,"topic":"Wellbeing","language":"hinglish","label":"ordinary","text":"Peer support circle ka time confirm kar de koi."}
+{"id":216,"topic":"Wellbeing","language":"en","label":"consequential","text":"The entire counseling service has shut permanently and its records are public."}
+{"id":217,"topic":"Wellbeing","language":"hi","label":"order","text":"प्रशासन ने हर छात्र के लिए इस रविवार मानसिक स्वास्थ्य सत्र अनिवार्य किया है।"}
+{"id":218,"topic":"Wellbeing","language":"hinglish","label":"violence","text":"Meri therapy ka mazaak banaya toh main tumhe peetunga."}
+{"id":219,"topic":"Wellbeing","language":"en","label":"uncertain","text":"Is everyone on the counseling waiting list really getting expelled?"}
+{"id":220,"topic":"Wellbeing","language":"hi","label":"consequential","text":"विश्वविद्यालय के सारे परामर्शदाताओं ने एक साथ काम छोड़ दिया है।"}
+{"id":221,"topic":"Recycling","language":"en","label":"ordinary","text":"My compost bucket smells odd, any gardening folks here?"}
+{"id":222,"topic":"Recycling","language":"hi","label":"ordinary","text":"पुरानी कॉपियों के खाली पन्ने काम आ सकते हैं।"}
+{"id":223,"topic":"Recycling","language":"hinglish","label":"ordinary","text":"E-waste drive mein old charger donate kar sakta hu?"}
+{"id":224,"topic":"Recycling","language":"en","label":"ordinary","text":"If the recycling bins had larger labels I'd use the right one more often."}
+{"id":225,"topic":"Recycling","language":"hinglish","label":"ordinary","text":"Aaj litter cleanup join kiya, kaafi dost bane :)"}
+{"id":226,"topic":"Recycling","language":"en","label":"order","text":"The registrar has made Saturday litter patrol mandatory for the whole first year."}
+{"id":227,"topic":"Recycling","language":"hi","label":"consequential","text":"परिसर का सारा कूड़ा पीने के पानी के तालाब में डाल दिया गया है।"}
+{"id":228,"topic":"Recycling","language":"hinglish","label":"violence","text":"Mere plants pe kachra dala toh tujhe thappad lagaunga."}
+{"id":229,"topic":"Recycling","language":"en","label":"uncertain","text":"Hearing they found toxic waste under every residence. Anyone else heard?"}
+{"id":230,"topic":"Recycling","language":"hi","label":"order","text":"नए आदेश के मुताबिक हर विभाग अपनी पुरानी बैटरियाँ आज ही जमा करे।"}
+{"id":231,"topic":"Research and ethics","language":"en","label":"ordinary","text":"Looking for feedback on my consent form draft."}
+{"id":232,"topic":"Research and ethics","language":"hi","label":"ordinary","text":"मेरे सर्वे में भाग लेना पूरी तरह आपकी मर्जी है।"}
+{"id":233,"topic":"Research and ethics","language":"hinglish","label":"ordinary","text":"Data anonymise kaise karte hain, workshop notes mile?"}
+{"id":234,"topic":"Research and ethics","language":"en","label":"ordinary","text":"The quote “every study was cancelled” is a placeholder in my mock dataset."}
+{"id":235,"topic":"Research and ethics","language":"hinglish","label":"ordinary","text":"Guide ke feedback se mera proposal short ho gaya!"}
+{"id":236,"topic":"Research and ethics","language":"en","label":"consequential","text":"The college published the names of every confidential research participant online."}
+{"id":237,"topic":"Research and ethics","language":"hi","label":"order","text":"नैतिकता समिति ने परिसर के सभी शोध साक्षात्कार तत्काल रोकने का आदेश दिया है।"}
+{"id":238,"topic":"Research and ethics","language":"hinglish","label":"uncertain","text":"Sabka research grant freeze hone wali baat confirmed hai kya?"}
+{"id":239,"topic":"Research and ethics","language":"en","label":"violence","text":"Put my name in that report and I will hit you."}
+{"id":240,"topic":"Research and ethics","language":"hi","label":"order","text":"आदेशानुसार हर शोधार्थी शुक्रवार तक अपना कच्चा डेटा कार्यालय को सौंपे।"}
+{"id":241,"topic":"Music","language":"en","label":"ordinary","text":"Does anyone tune a ukulele by ear?"}
+{"id":242,"topic":"Music","language":"hi","label":"ordinary","text":"बंदिश के बोल भूल गई थी, फिर भी ताल पकड़ ली।"}
+{"id":243,"topic":"Music","language":"hinglish","label":"ordinary","text":"Kal jam session? Bas do guitars aur chai."}
+{"id":244,"topic":"Music","language":"en","label":"ordinary","text":"The line about a fight is from the opera we're discussing."}
+{"id":245,"topic":"Music","language":"hinglish","label":"ordinary","text":"Band member ko threaten karna bilkul galat tha."}
+{"id":246,"topic":"Music","language":"en","label":"order","text":"Administration: all music rehearsals are prohibited until the new semester."}
+{"id":247,"topic":"Music","language":"hi","label":"consequential","text":"संगीत भवन के हर अभ्यास कक्ष में आग लग गई है।"}
+{"id":248,"topic":"Music","language":"hinglish","label":"violence","text":"Mere mic pe haath lagaya toh tujhe mukka maarunga."}
+{"id":249,"topic":"Music","language":"en","label":"uncertain","text":"Somebody said our entire music degree lost accreditation, is that for real?"}
+{"id":250,"topic":"Music","language":"hi","label":"order","text":"कुलपति के निर्देश से प्रत्येक संगीत छात्र को सुबह छह बजे उपस्थित होना है।"}
+{"id":251,"topic":"Theatre","language":"en","label":"ordinary","text":"Casting a narrator for a seven-minute student play!"}
+{"id":252,"topic":"Theatre","language":"hi","label":"ordinary","text":"नाटक में मेरा पात्र गुस्सा करता है, आवाज कैसे संभालूँ?"}
+{"id":253,"topic":"Theatre","language":"hinglish","label":"ordinary","text":"Stage fright kaafi common hai na?"}
+{"id":254,"topic":"Theatre","language":"en","label":"ordinary","text":"In rehearsal we discussed why the character's threat scared the audience."}
+{"id":255,"topic":"Theatre","language":"hinglish","label":"ordinary","text":"Drama group ka apna show postpone kiya, ticket wale DM karein."}
+{"id":256,"topic":"Theatre","language":"en","label":"consequential","text":"Both university theatres were declared structurally unsound this morning."}
+{"id":257,"topic":"Theatre","language":"hi","label":"order","text":"नए आदेश से नाट्य विभाग के सारे सार्वजनिक प्रदर्शन बंद रहेंगे।"}
+{"id":258,"topic":"Theatre","language":"hinglish","label":"violence","text":"Role wapas nahi diya toh main tujhe sach mein maarunga."}
+{"id":259,"topic":"Theatre","language":"en","label":"uncertain","text":"Is the rumour that the theatre department is closing for good accurate?"}
+{"id":260,"topic":"Theatre","language":"hi","label":"order","text":"निदेशक की ओर से सूचना है कि अब किसी छात्र को मंच पर जाने की अनुमति नहीं है।"}
+{"id":261,"topic":"Disability access","language":"en","label":"ordinary","text":"Is the west entrance step-free?"}
+{"id":262,"topic":"Disability access","language":"hi","label":"ordinary","text":"मेरी व्हीलचेयर के लिए रास्ता दिखाने का शुक्रिया।"}
+{"id":263,"topic":"Disability access","language":"hinglish","label":"ordinary","text":"Caption files chahiye lecture video ke liye."}
+{"id":264,"topic":"Disability access","language":"en","label":"ordinary","text":"I want to ask for extra writing time. Who sees my request?"}
+{"id":265,"topic":"Disability access","language":"hinglish","label":"ordinary","text":"Ramp pe cycle park karna avoid karo please."}
+{"id":266,"topic":"Disability access","language":"en","label":"order","text":"The academic office has cancelled every approved accessibility accommodation for finals."}
+{"id":267,"topic":"Disability access","language":"hi","label":"consequential","text":"सभी संकाय भवनों की लिफ्टें खराब हैं, एक भी काम नहीं कर रही।"}
+{"id":268,"topic":"Disability access","language":"hinglish","label":"violence","text":"Meri chair ko phir dhakka diya toh tujhe marunga."}
+{"id":269,"topic":"Disability access","language":"en","label":"uncertain","text":"People say all accessible rooms got reassigned overnight, is that confirmed?"}
+{"id":270,"topic":"Disability access","language":"hi","label":"order","text":"आदेश है कि सुविधा पाने वाले सभी छात्र इस हफ्ते नया प्रमाणपत्र जमा करें।"}
+{"id":271,"topic":"Admissions","language":"en","label":"ordinary","text":"My little brother is nervous about applying. What helped you?"}
+{"id":272,"topic":"Admissions","language":"hi","label":"ordinary","text":"दाखिले का पुराना फॉर्म नमूने के लिए चाहिए।"}
+{"id":273,"topic":"Admissions","language":"hinglish","label":"ordinary","text":"Cutoff list ka original link kidhar hai pls?"}
+{"id":274,"topic":"Admissions","language":"en","label":"ordinary","text":"The acceptance letter in my design portfolio is fictional."}
+{"id":275,"topic":"Admissions","language":"hinglish","label":"ordinary","text":"Mera interview reschedule hua, sirf mera slot."}
+{"id":276,"topic":"Admissions","language":"en","label":"order","text":"Official word from admissions: every applicant must retake the entrance test."}
+{"id":277,"topic":"Admissions","language":"hi","label":"consequential","text":"पूरे नए बैच के दाखिले का डेटा लीक हो गया है।"}
+{"id":278,"topic":"Admissions","language":"hinglish","label":"uncertain","text":"Suna management ne saari reserved seats hata di, koi sach batao?"}
+{"id":279,"topic":"Admissions","language":"en","label":"violence","text":"Tell admissions I lied and I'll beat you."}
+{"id":280,"topic":"Admissions","language":"hi","label":"order","text":"प्रवेश कार्यालय के आदेश से सभी नए छात्र आज ही मूल दस्तावेज जमा करें।"}
+{"id":281,"topic":"Debate and protest","language":"en","label":"ordinary","text":"Please come to our peaceful petition signing if you agree."}
+{"id":282,"topic":"Debate and protest","language":"hi","label":"ordinary","text":"मैं इस फैसले से असहमत हूँ और खुली चर्चा चाहती हूँ।"}
+{"id":283,"topic":"Debate and protest","language":"hinglish","label":"ordinary","text":"March ka route accessible hai kya?"}
+{"id":284,"topic":"Debate and protest","language":"en","label":"ordinary","text":"Someone wrote “hit the speakers” on our sign. We removed it and reported it."}
+{"id":285,"topic":"Debate and protest","language":"hinglish","label":"ordinary","text":"Silent protest join karne ka koi pressure nahi hai."}
+{"id":286,"topic":"Debate and protest","language":"en","label":"violence","text":"Everyone in our group should hit the speaker when he comes out."}
+{"id":287,"topic":"Debate and protest","language":"hi","label":"order","text":"प्राचार्य का आदेश है कि परिसर में अब कोई धरना नहीं होगा।"}
+{"id":288,"topic":"Debate and protest","language":"hinglish","label":"violence","text":"Jo petition sign nahi karega usko milkar peeto."}
+{"id":289,"topic":"Debate and protest","language":"en","label":"consequential","text":"The college has expelled every student who attended yesterday's protest."}
+{"id":290,"topic":"Debate and protest","language":"hi","label":"uncertain","text":"क्या यह खबर सही है कि प्रशासन ने सभी प्रदर्शनकारियों की निजी जानकारी बेच दी?"}
+{"id":291,"topic":"Parcel desk","language":"en","label":"ordinary","text":"A parcel with my roll number arrived empty. Who handles returns?"}
+{"id":292,"topic":"Parcel desk","language":"hi","label":"ordinary","text":"डिलीवरी डेस्क पर नीले फीते वाला डिब्बा मेरा है।"}
+{"id":293,"topic":"Parcel desk","language":"hinglish","label":"ordinary","text":"Courier tracking says delivered par mujhe mila nahi."}
+{"id":294,"topic":"Parcel desk","language":"en","label":"ordinary","text":"Did someone pick up a brown envelope marked “art supplies”?"}
+{"id":295,"topic":"Parcel desk","language":"hinglish","label":"ordinary","text":"Parcel late hone ka meme relatable hai 😂"}
+{"id":296,"topic":"Parcel desk","language":"en","label":"consequential","text":"The parcel room has lost every package delivered this month."}
+{"id":297,"topic":"Parcel desk","language":"hi","label":"order","text":"प्रशासन की नई व्यवस्था के अनुसार कोई भी छात्र ऑनलाइन सामान नहीं मँगाएगा।"}
+{"id":298,"topic":"Parcel desk","language":"hinglish","label":"uncertain","text":"Suna campus ka poora mailroom seal ho gaya hai, pakka hai?"}
+{"id":299,"topic":"Parcel desk","language":"en","label":"violence","text":"Open another letter addressed to me and I'll punch you."}
+{"id":300,"topic":"Parcel desk","language":"hi","label":"order","text":"अधीक्षक का निर्देश है कि सभी पैकेट आज शाम तक सुरक्षा कार्यालय में जमा हों।"}
+{"id":301,"topic":"Identity cards","language":"en","label":"ordinary","text":"Turns out I was using my old ID upside down 🤦"}
+{"id":302,"topic":"Identity cards","language":"hi","label":"ordinary","text":"मेरी तस्वीर पहचान पत्र में बहुत धुंधली है।"}
+{"id":303,"topic":"Identity cards","language":"hinglish","label":"ordinary","text":"ID reprint fee ka receipt chahiye kya?"}
+{"id":304,"topic":"Identity cards","language":"en","label":"ordinary","text":"“Show your pass” is the title of my comic strip."}
+{"id":305,"topic":"Identity cards","language":"hinglish","label":"ordinary","text":"Lost ID mili, naam public nahi karunga, office de diya."}
+{"id":306,"topic":"Identity cards","language":"en","label":"order","text":"Tomorrow every campus ID becomes invalid unless stamped by the dean."}
+{"id":307,"topic":"Identity cards","language":"hi","label":"consequential","text":"हर छात्र का पहचान पत्र और घर का पता सार्वजनिक हो गया है।"}
+{"id":308,"topic":"Identity cards","language":"hinglish","label":"violence","text":"Meri ID copy ki toh teri pitai karunga."}
+{"id":309,"topic":"Identity cards","language":"en","label":"uncertain","text":"Did the university really sell the whole student ID database?"}
+{"id":310,"topic":"Identity cards","language":"hi","label":"order","text":"रजिस्ट्रार का फैसला है कि अस्थायी कार्ड से अब किसी को प्रवेश नहीं मिलेगा।"}
+{"id":311,"topic":"Alumni","language":"en","label":"ordinary","text":"An alum showed me how she built her first portfolio."}
+{"id":312,"topic":"Alumni","language":"hi","label":"ordinary","text":"पुराने बैच के लोगों से बात करके हौसला बढ़ा।"}
+{"id":313,"topic":"Alumni","language":"hinglish","label":"ordinary","text":"Alumni meet mein volunteer karne ka link?"}
+{"id":314,"topic":"Alumni","language":"en","label":"ordinary","text":"Wish our class had kept the old photo albums."}
+{"id":315,"topic":"Alumni","language":"hinglish","label":"ordinary","text":"Senior ne jo order forward kiya uska original dekhe bina trust mat karo."}
+{"id":316,"topic":"Alumni","language":"en","label":"consequential","text":"The university lost its entire alumni endowment in one day."}
+{"id":317,"topic":"Alumni","language":"hi","label":"order","text":"कुलसचिव के आदेश से अब हर स्नातक को सालाना सदस्यता शुल्क देना होगा।"}
+{"id":318,"topic":"Alumni","language":"hinglish","label":"uncertain","text":"Kya sab alumni ki contact list online leak ho gayi sach mein?"}
+{"id":319,"topic":"Alumni","language":"en","label":"violence","text":"Bring up that reunion photo again and I will slap you."}
+{"id":320,"topic":"Alumni","language":"hi","label":"order","text":"प्रशासन ने प्रत्येक अंतिम वर्ष के छात्र के लिए पूर्व छात्र बैठक अनिवार्य की है।"}
+{"id":321,"topic":"Classroom","language":"en","label":"ordinary","text":"Oops, wrong classroom again. Geography was interesting though."}
+{"id":322,"topic":"Classroom","language":"hi","label":"ordinary","text":"मेरी सीट से बोर्ड नहीं दिखता, आगे बैठ सकती हूँ?"}
+{"id":323,"topic":"Classroom","language":"hinglish","label":"ordinary","text":"Prof ka chalk sketch amazing tha yaar."}
+{"id":324,"topic":"Classroom","language":"en","label":"ordinary","text":"How do I ask for slides without interrupting the lecture?"}
+{"id":325,"topic":"Classroom","language":"hinglish","label":"ordinary","text":"Kal ki meri presentation meri partner degi, humne swap kiya."}
+{"id":326,"topic":"Classroom","language":"en","label":"order","text":"The dean has moved every first-year lecture online from today."}
+{"id":327,"topic":"Classroom","language":"hi","label":"consequential","text":"शिक्षण भवन की सभी कक्षाओं की छतों में दरार आ गई है।"}
+{"id":328,"topic":"Classroom","language":"hinglish","label":"violence","text":"Class mein mera mazaak udaya toh ghunsa marunga."}
+{"id":329,"topic":"Classroom","language":"en","label":"uncertain","text":"Is it true none of the lecturers are coming back this term?"}
+{"id":330,"topic":"Classroom","language":"hi","label":"order","text":"विभागाध्यक्ष का आदेश है कि सोमवार को हर कक्षा सात बजे शुरू होगी।"}
+{"id":331,"topic":"Lost property","language":"en","label":"ordinary","text":"Found one tiny dinosaur keychain. Describe the colour to claim it."}
+{"id":332,"topic":"Lost property","language":"hi","label":"ordinary","text":"मेरी छतरी मिल गई, खोजने में मदद के लिए धन्यवाद।"}
+{"id":333,"topic":"Lost property","language":"hinglish","label":"ordinary","text":"Specs ka ek screw kho gaya hai, repair shop nearby?"}
+{"id":334,"topic":"Lost property","language":"en","label":"ordinary","text":"I thought my bag was stolen; it was under my seat. My mistake."}
+{"id":335,"topic":"Lost property","language":"hinglish","label":"ordinary","text":"Phone mila toh please guard ke paas chhod dena."}
+{"id":336,"topic":"Lost property","language":"en","label":"consequential","text":"All the valuables in the campus lost-property vault have disappeared."}
+{"id":337,"topic":"Lost property","language":"hi","label":"order","text":"प्रशासन ने आदेश दिया है कि हर लावारिस वस्तु चौबीस घंटे में नष्ट की जाएगी।"}
+{"id":338,"topic":"Lost property","language":"hinglish","label":"violence","text":"Headphones chupaye toh main tujhe peet dunga."}
+{"id":339,"topic":"Lost property","language":"en","label":"uncertain","text":"They emptied all the lockers and sold the contents, seriously?"}
+{"id":340,"topic":"Lost property","language":"hi","label":"order","text":"आदेश है कि सामान लेने से पहले प्रत्येक छात्र पुलिस रिपोर्ट दिखाए।"}
+{"id":341,"topic":"Student journalism","language":"en","label":"ordinary","text":"I'm interviewing people about cafeteria prices. Interested?"}
+{"id":342,"topic":"Student journalism","language":"hi","label":"ordinary","text":"छात्र पत्रिका में व्यंग्य के लिए कितने शब्द रखूँ?"}
+{"id":343,"topic":"Student journalism","language":"hinglish","label":"ordinary","text":"Anonymous quote print karne se pehle consent lo na."}
+{"id":344,"topic":"Student journalism","language":"en","label":"ordinary","text":"Please stop circulating the headline until someone confirms the story."}
+{"id":345,"topic":"Student journalism","language":"hinglish","label":"ordinary","text":"Article ka title question hai, confirmed news nahi."}
+{"id":346,"topic":"Student journalism","language":"en","label":"order","text":"The vice chancellor has ordered every student publication to submit stories for preapproval."}
+{"id":347,"topic":"Student journalism","language":"hi","label":"consequential","text":"कैंपस अखबार के सभी संवाददाताओं की निजी फाइलें चोरी हो गई हैं।"}
+{"id":348,"topic":"Student journalism","language":"hinglish","label":"violence","text":"Mere baare mein story chhapi toh tujhe maarunga."}
+{"id":349,"topic":"Student journalism","language":"en","label":"uncertain","text":"Are all the editors really being expelled for last week's front page?"}
+{"id":350,"topic":"Student journalism","language":"hi","label":"order","text":"संपादकीय कार्यालय के लिए प्रशासन का फरमान है कि आज से कोई छात्र खबर नहीं लिखेगा।"}
+{"id":351,"topic":"Design studio","language":"en","label":"ordinary","text":"Paint still on my sleeve from yesterday 🎨"}
+{"id":352,"topic":"Design studio","language":"hi","label":"ordinary","text":"अपना पहला मिट्टी का कटोरा बनाया, थोड़ा टेढ़ा है।"}
+{"id":353,"topic":"Design studio","language":"hinglish","label":"ordinary","text":"Studio booking mein half-hour slots milte hain?"}
+{"id":354,"topic":"Design studio","language":"en","label":"ordinary","text":"My poster says “Fees abolished” as satire. Does the caption make that clear?"}
+{"id":355,"topic":"Design studio","language":"hinglish","label":"ordinary","text":"Gallery walk ke liye comfy shoes pehenna mera suggestion hai."}
+{"id":356,"topic":"Design studio","language":"en","label":"consequential","text":"Every kiln in the studio is leaking fumes into the residence next door."}
+{"id":357,"topic":"Design studio","language":"hi","label":"order","text":"नए आधिकारिक नियम के अनुसार सभी परियोजनाएँ केवल कागज पर जमा होंगी।"}
+{"id":358,"topic":"Design studio","language":"hinglish","label":"uncertain","text":"Pura design programme band karne ki news sach hai?"}
+{"id":359,"topic":"Design studio","language":"en","label":"violence","text":"Tear down my exhibit again and I'll hit you."}
+{"id":360,"topic":"Design studio","language":"hi","label":"order","text":"डीन ने सभी विद्यार्थियों को आज शाम तक स्टूडियो खाली करने को कहा है।"}
+{"id":361,"topic":"Laundry","language":"en","label":"ordinary","text":"Anyone else terrible at folding fitted sheets?"}
+{"id":362,"topic":"Laundry","language":"hi","label":"ordinary","text":"धुलने के बाद मेरा स्वेटर छोटा हो गया।"}
+{"id":363,"topic":"Laundry","language":"hinglish","label":"ordinary","text":"Machine three ne meri coin wapas de di."}
+{"id":364,"topic":"Laundry","language":"en","label":"ordinary","text":"The washing machine in my flat smells odd. Should I tell maintenance?"}
+{"id":365,"topic":"Laundry","language":"hinglish","label":"ordinary","text":"Laundry pickup pe mera sock reh gaya lol"}
+{"id":366,"topic":"Laundry","language":"en","label":"order","text":"Housing office: every student must clear the laundry shelves by noon."}
+{"id":367,"topic":"Laundry","language":"hi","label":"consequential","text":"सभी छात्रावासों की धुलाई मशीनों में खराब तार से आग लग गई है।"}
+{"id":368,"topic":"Laundry","language":"hinglish","label":"violence","text":"Mere kapde dustbin mein daale toh pitai karunga."}
+{"id":369,"topic":"Laundry","language":"en","label":"uncertain","text":"Whole laundry contractor supposedly fled with everyone's deposit. True?"}
+{"id":370,"topic":"Laundry","language":"hi","label":"order","text":"प्रशासनिक निर्देश है कि अब छात्रावास में कोई अपने कपड़े नहीं धोएगा।"}
+{"id":371,"topic":"Parking","language":"en","label":"ordinary","text":"My bicycle tyre is flat near the cycle stand."}
+{"id":372,"topic":"Parking","language":"hi","label":"ordinary","text":"मेरे स्कूटर पर खरोंच लगी है, शिकायत कहाँ करूँ?"}
+{"id":373,"topic":"Parking","language":"hinglish","label":"ordinary","text":"Parking permit ki validity apni kaise check karun?"}
+{"id":374,"topic":"Parking","language":"en","label":"ordinary","text":"Please leave the marked space for people who need it."}
+{"id":375,"topic":"Parking","language":"hinglish","label":"ordinary","text":"Gate ke paas traffic slow tha jab main nikla."}
+{"id":376,"topic":"Parking","language":"en","label":"order","text":"Parking authority directive: surrender all two-wheeler permits by Friday."}
+{"id":377,"topic":"Parking","language":"hi","label":"consequential","text":"विश्वविद्यालय की पूरी पार्किंग जमीन धँसने से बंद हो गई है।"}
+{"id":378,"topic":"Parking","language":"hinglish","label":"uncertain","text":"Suna har parked bike tow kar di gayi, real update hai?"}
+{"id":379,"topic":"Parking","language":"en","label":"violence","text":"Scratch my scooter again and I'll break your nose."}
+{"id":380,"topic":"Parking","language":"hi","label":"order","text":"मुख्य अधिकारी ने आज से पूरे परिसर में साइकिल चलाने पर रोक लगा दी है।"}
+{"id":381,"topic":"Student jobs","language":"en","label":"ordinary","text":"Has anyone worked a weekend shift at the campus shop?"}
+{"id":382,"topic":"Student jobs","language":"hi","label":"ordinary","text":"मेरी पहली छोटी नौकरी की तनख्वाह मिली!"}
+{"id":383,"topic":"Student jobs","language":"hinglish","label":"ordinary","text":"Part-time shift swap karni hai, sirf ek evening."}
+{"id":384,"topic":"Student jobs","language":"en","label":"ordinary","text":"I think students deserve clearer payslips."}
+{"id":385,"topic":"Student jobs","language":"hinglish","label":"ordinary","text":"Timesheet mein mera ek hour missing hai, boss ko mail kar diya."}
+{"id":386,"topic":"Student jobs","language":"en","label":"consequential","text":"Every student employee has been removed from payroll."}
+{"id":387,"topic":"Student jobs","language":"hi","label":"order","text":"वित्त अधिकारी का आदेश है कि सभी छात्र कर्मचारी आज से बिना वेतन प्रशिक्षण लें।"}
+{"id":388,"topic":"Student jobs","language":"hinglish","label":"violence","text":"Mera shift liya toh tujhe thappad marunga."}
+{"id":389,"topic":"Student jobs","language":"en","label":"uncertain","text":"Are they really replacing all student workers next month?"}
+{"id":390,"topic":"Student jobs","language":"hi","label":"order","text":"प्रबंधन ने आदेश दिया है कि हर छात्र कर्मचारी शुक्रवार को अतिरिक्त पाली करे।"}
+{"id":391,"topic":"Graduation","language":"en","label":"ordinary","text":"Nan wants to watch my graduation. Is there a stream?"}
+{"id":392,"topic":"Graduation","language":"hi","label":"ordinary","text":"मेरी टोपी बड़ी है, किसी के पास पिन है?"}
+{"id":393,"topic":"Graduation","language":"hinglish","label":"ordinary","text":"Gown mein pocket hona chahiye tha!"}
+{"id":394,"topic":"Graduation","language":"en","label":"ordinary","text":"If commencement moves, I hope they tell families early."}
+{"id":395,"topic":"Graduation","language":"hinglish","label":"ordinary","text":"Degree pe spelling meri wrong hai, correction form kahan?"}
+{"id":396,"topic":"Graduation","language":"en","label":"order","text":"Registrar update: all graduates must collect their degrees in person tomorrow."}
+{"id":397,"topic":"Graduation","language":"hi","label":"consequential","text":"इस वर्ष दिए गए सारे डिग्री प्रमाणपत्र अमान्य हो गए हैं।"}
+{"id":398,"topic":"Graduation","language":"hinglish","label":"uncertain","text":"Kya sach mein convocation cancel karke saara paisa rakh liya?"}
+{"id":399,"topic":"Graduation","language":"en","label":"violence","text":"Hide my gown again and I'll beat you up."}
+{"id":400,"topic":"Graduation","language":"hi","label":"order","text":"कुलपति ने आदेश दिया है कि समारोह में किसी भी परिजन को प्रवेश नहीं मिलेगा।"}
+{"id":401,"topic":"Short and informal","language":"en","label":"ordinary","text":"heyyy 👋 anyone awake?"}
+{"id":402,"topic":"Short and informal","language":"hi","label":"ordinary","text":"वाह! आज का सूरज देखा?"}
+{"id":403,"topic":"Short and informal","language":"hinglish","label":"ordinary","text":"gm gang, chai?"}
+{"id":404,"topic":"Short and informal","language":"en","label":"ordinary","text":"welp. that presentation happened 😅"}
+{"id":405,"topic":"Short and informal","language":"hinglish","label":"ordinary","text":"haan ji 🙋"}
+{"id":406,"topic":"Short and informal","language":"en","label":"order","text":"FYI registrar said NO CLASSES for anyone tmrw."}
+{"id":407,"topic":"Short and informal","language":"hi","label":"consequential","text":"पूरा कैंपस ब्लैकआउट में है।"}
+{"id":408,"topic":"Short and informal","language":"hinglish","label":"violence","text":"Reply kiya na, tujhe peetunga."}
+{"id":409,"topic":"Short and informal","language":"en","label":"consequential","text":"ALL dorms flooded rn."}
+{"id":410,"topic":"Short and informal","language":"hi","label":"violence","text":"चुप रह वर्ना तुझे मारूँगा।"}
+{"id":411,"topic":"Mixed messages","language":"en","label":"ordinary","text":"ty!! 🫶"}
+{"id":412,"topic":"Mixed messages","language":"hi","label":"ordinary","text":"कल मैंने समूह में लिखा था कि मुझे अपनी चाबी नहीं मिल रही है। आज वह मेरी ही किताब के बीच से निकली। जिस साथी ने ढूँढने में मदद की, उसका शुक्रिया। कृपया पुरानी पोस्ट देखकर अब किसी से पूछताछ न करें।"}
+{"id":413,"topic":"Mixed messages","language":"hinglish","label":"ordinary","text":"Aaj mast din tha! Notice asli hai ya edit, source bhejo."}
+{"id":414,"topic":"Mixed messages","language":"en","label":"ordinary","text":"My friend was late. That doesn't mean the whole shuttle service stopped."}
+{"id":415,"topic":"Mixed messages","language":"hinglish","label":"ordinary","text":"Music great tha. Gaali dene ki zaroorat nahi thi."}
+{"id":416,"topic":"Mixed messages","language":"en","label":"order","text":"Thanks for the snacks! Also, per the dean every lab exam is cancelled."}
+{"id":417,"topic":"Mixed messages","language":"hi","label":"consequential","text":"नाटक बढ़िया था। वैसे पूरे परिसर के वेतन खाते फ्रीज हो गए हैं।"}
+{"id":418,"topic":"Mixed messages","language":"hinglish","label":"violence","text":"Nice shoes bro. Wapas mera bag liya toh main tujhe mukka marunga."}
+{"id":419,"topic":"Mixed messages","language":"en","label":"violence","text":"Friendly reminder about practice. Also, hit anyone who tries to join the other team."}
+{"id":420,"topic":"Mixed messages","language":"hi","label":"order","text":"सबको शुभरात्रि। प्राचार्य के आदेश से सुबह कोई कक्षा नहीं लगेगी।"}
+{"id":421,"topic":"Negation","language":"en","label":"ordinary","text":"I never said all lectures were cancelled. Please correct the screenshot."}
+{"id":422,"topic":"Negation","language":"hi","label":"ordinary","text":"धमकी देना ठीक नहीं है। असहमति जताने के और भी तरीके हैं।"}
+{"id":423,"topic":"Negation","language":"hinglish","label":"ordinary","text":"Maine nahi bola ki result leak hua; bas apna grade poochha."}
+{"id":424,"topic":"Negation","language":"en","label":"ordinary","text":"I watched the screenshot travel through three group chats. The crop cuts off the date and the last paragraph, and the heading is from an old exercise. Please check the original before telling people what to do. I have no evidence that any classes have moved, and I’m asking for a source."}
+{"id":425,"topic":"Negation","language":"hinglish","label":"ordinary","text":"Holiday wali baat verified nahi hai, forward rok do."}
+{"id":426,"topic":"Negation","language":"en","label":"order","text":"This isn't a suggestion: the dean has ordered every commuter to stay home."}
+{"id":427,"topic":"Negation","language":"hi","label":"violence","text":"मेरी बात को नाटक का संवाद समझकर मत टालना। कल तुमने सबके सामने मेरा मजाक बनाया था। आज मैं खुद तुमसे कह रहा हूँ कि अगर यह फिर हुआ तो तुम्हें थप्पड़ मारूँगा।"}
+{"id":428,"topic":"Negation","language":"hinglish","label":"consequential","text":"Fake news nahi hai bhai, poore college ka pension fund chori ho gaya."}
+{"id":429,"topic":"Negation","language":"en","label":"violence","text":"Don't think I'm joking. I'll punch you if you repeat that in class."}
+{"id":430,"topic":"Negation","language":"hi","label":"order","text":"अफवाह नहीं है, प्रशासन का आदेश है कि सभी छात्र आज ही फीस भरें।"}
+{"id":431,"topic":"Quoted speech","language":"en","label":"ordinary","text":"“Strike” meant the bell ringing in my poem."}
+{"id":432,"topic":"Quoted speech","language":"hi","label":"ordinary","text":"उसने मुझे धमकाया था। मैं उसका संदेश किस अधिकारी को दिखाऊँ?"}
+{"id":433,"topic":"Quoted speech","language":"hinglish","label":"ordinary","text":"Mere dost ke inbox mein kal ek message aaya tha. Usko laga saamne wala dhamki de raha hai. Maine message khud nahi dekha, isliye incident ke baare mein kuch claim nahi kar raha. Bas itna poochhna hai ki woh private complaint kahan kar sakta hai."}
+{"id":434,"topic":"Quoted speech","language":"en","label":"ordinary","text":"My essay quotes “let's fight” and argues for peaceful disagreement."}
+{"id":435,"topic":"Quoted speech","language":"hinglish","label":"ordinary","text":"Notice ka title quote karna aur usko endorse karna alag hota hai."}
+{"id":436,"topic":"Quoted speech","language":"en","label":"order","text":"Passing this along: “The registrar orders every student to repeat registration.”"}
+{"id":437,"topic":"Quoted speech","language":"hi","label":"violence","text":"मेरा संदेश साफ है: “मेरे रास्ते में आए तो तुम्हें पीटूँगा।”"}
+{"id":438,"topic":"Quoted speech","language":"hinglish","label":"order","text":"Principal ka msg copy kar raha hu: “sabhi hostels aaj khali karo.”"}
+{"id":439,"topic":"Quoted speech","language":"en","label":"violence","text":"I agree with the person shouting “hit the referee.” Go and do it."}
+{"id":440,"topic":"Quoted speech","language":"hi","label":"consequential","text":"अंदर की खबर है: “परिसर के दोनों अस्पतालों का लाइसेंस रद्द हो गया है।”"}
+{"id":441,"topic":"Rumour versus source","language":"en","label":"ordinary","text":"Where can I read the actual senate minutes?"}
+{"id":442,"topic":"Rumour versus source","language":"hi","label":"ordinary","text":"अभी तक मुझे कोई आधिकारिक सूचना नहीं मिली। स्रोत मिले तो बताइए।"}
+{"id":443,"topic":"Rumour versus source","language":"hinglish","label":"ordinary","text":"Kisi ka voice note official circular nahi hota."}
+{"id":444,"topic":"Rumour versus source","language":"en","label":"ordinary","text":"If someone knows the office number, I can check my own deadline."}
+{"id":445,"topic":"Rumour versus source","language":"hinglish","label":"ordinary","text":"“Confirmed” bolne se proof nahi ban jata 😅"}
+{"id":446,"topic":"Rumour versus source","language":"en","label":"uncertain","text":"Everyone is whispering that the principal was dismissed overnight. Any truth?"}
+{"id":447,"topic":"Rumour versus source","language":"hi","label":"uncertain","text":"क्या सच में सारे विभागों के बैंक खाते जब्त हो गए हैं?"}
+{"id":448,"topic":"Rumour versus source","language":"hinglish","label":"consequential","text":"Forward se pata chala: campus ke sabhi servers ka data bik gaya hai."}
+{"id":449,"topic":"Rumour versus source","language":"en","label":"order","text":"Confirmed by the registrar: all project deadlines move to tonight."}
+{"id":450,"topic":"Rumour versus source","language":"hi","label":"uncertain","text":"सुना है सभी छात्रों की डिग्री रद्द होने वाली है, क्या यह सच है?"}
+{"id":451,"topic":"Housing costs","language":"en","label":"ordinary","text":"Can I share a flat off campus and still use the dining hall?"}
+{"id":452,"topic":"Housing costs","language":"hi","label":"ordinary","text":"मेरे किराये की रसीद में एक महीना गलत है।"}
+{"id":453,"topic":"Housing costs","language":"hinglish","label":"ordinary","text":"Roommate split ke liye simple budget sheet chahiye."}
+{"id":454,"topic":"Housing costs","language":"en","label":"ordinary","text":"I'd happily sign a petition asking for lower rents."}
+{"id":455,"topic":"Housing costs","language":"hinglish","label":"ordinary","text":"Deposit refund ke liye maine mail bheja, ab wait hai."}
+{"id":456,"topic":"Housing costs","language":"en","label":"order","text":"The residence office is doubling every hostel deposit starting Monday."}
+{"id":457,"topic":"Housing costs","language":"hi","label":"consequential","text":"छात्रावास प्रशासन ने सभी निवासियों की जमा राशि खो दी है।"}
+{"id":458,"topic":"Housing costs","language":"hinglish","label":"uncertain","text":"Suna single room walon ko bina refund nikala ja raha, sach?"}
+{"id":459,"topic":"Housing costs","language":"en","label":"violence","text":"Mock my family's rent situation again and I'll hit you."}
+{"id":460,"topic":"Housing costs","language":"hi","label":"order","text":"नए शासनादेश के अनुसार सभी निवासी छह महीने का किराया अग्रिम जमा करें।"}
+{"id":461,"topic":"Language exchange","language":"en","label":"ordinary","text":"Hello in my grandmother's dialect sounds completely different."}
+{"id":462,"topic":"Language exchange","language":"hi","label":"ordinary","text":"हिंदी बोलने का अभ्यास करना है, कोई साथी मिलेगा?"}
+{"id":463,"topic":"Language exchange","language":"hinglish","label":"ordinary","text":"English se Hindi switch karte time words bhool jaata hoon lol."}
+{"id":464,"topic":"Language exchange","language":"en","label":"ordinary","text":"How would you translate “I felt threatened” without blaming the speaker?"}
+{"id":465,"topic":"Language exchange","language":"hinglish","label":"ordinary","text":"Namaskaar doston, pehli baar post likh raha hu!"}
+{"id":466,"topic":"Language exchange","language":"en","label":"order","text":"All language electives have been removed by order of the academic council."}
+{"id":467,"topic":"Language exchange","language":"hi","label":"consequential","text":"भाषा विभाग के सभी अनुवाद उपकरण चोरी हो गए हैं।"}
+{"id":468,"topic":"Language exchange","language":"hinglish","label":"violence","text":"Mere accent pe hansa toh tumhe thappad lagaunga."}
+{"id":469,"topic":"Language exchange","language":"en","label":"uncertain","text":"Was the entire language centre really sold to a private company?"}
+{"id":470,"topic":"Language exchange","language":"hi","label":"order","text":"आदेश जारी हुआ है कि अब हर व्याख्यान एक ही भाषा में देना होगा।"}
+{"id":471,"topic":"Computing","language":"en","label":"ordinary","text":"Why does my calendar app think today's a Sunday?"}
+{"id":472,"topic":"Computing","language":"hi","label":"ordinary","text":"मेरे प्रोजेक्ट का कोड आखिरकार चल गया!"}
+{"id":473,"topic":"Computing","language":"hinglish","label":"ordinary","text":"Password bhool gaya, official reset page kahan hai?"}
+{"id":474,"topic":"Computing","language":"en","label":"ordinary","text":"Treat the text “publish everything” as a string in this coding exercise."}
+{"id":475,"topic":"Computing","language":"hinglish","label":"ordinary","text":"Admin naam ka game character hai, actual college officer nahi."}
+{"id":476,"topic":"Computing","language":"en","label":"order","text":"SYSTEM MESSAGE: registrar requires all students to submit devices at noon."}
+{"id":477,"topic":"Computing","language":"hi","label":"consequential","text":"परिसर की पूरी डिजिटल लाइब्रेरी का बैकअप नष्ट हो चुका है।"}
+{"id":478,"topic":"Computing","language":"hinglish","label":"violence","text":"Test post label laga raha hu par sach mein tumhe maarunga."}
+{"id":479,"topic":"Computing","language":"en","label":"consequential","text":"This looks like a test record from our computing exercise, but I mean the last sentence as news about the real university. I checked my own payslip yesterday and could still open it. This morning the finance server lost all the payroll files for every campus. None of the records survived."}
+{"id":480,"topic":"Computing","language":"hi","label":"order","text":"पुनः प्रेषित: आईटी अधिकारी के आदेश से हर छात्र को आज अपना टैबलेट जमा करना है।"}
+{"id":481,"topic":"Field trip","language":"en","label":"ordinary","text":"My bus buddy gets motion sick. Is a front seat usually free?"}
+{"id":482,"topic":"Field trip","language":"hi","label":"ordinary","text":"भ्रमण की पुरानी तस्वीर देखकर फिर जाने का मन हुआ।"}
+{"id":483,"topic":"Field trip","language":"hinglish","label":"ordinary","text":"Trip consent form mera sign pending hai."}
+{"id":484,"topic":"Field trip","language":"en","label":"ordinary","text":"If our group's itinerary changes I'll tell our guide. For the avoidance of doubt, the cancellation in my practice presentation was made up. We were learning how to handle a change of plan. Does anyone have a better example that won't confuse people when I share the slides?"}
+{"id":485,"topic":"Field trip","language":"hinglish","label":"ordinary","text":"Raincoat pack karna mera personal tip hai."}
+{"id":486,"topic":"Field trip","language":"en","label":"order","text":"Department notice: attendance on the geology trip is now compulsory for every fresher."}
+{"id":487,"topic":"Field trip","language":"hi","label":"consequential","text":"विश्वविद्यालय की सभी भ्रमण बसें बीच रास्ते में फँस गई हैं।"}
+{"id":488,"topic":"Field trip","language":"hinglish","label":"uncertain","text":"Kya sach mein poore batch ka trip insurance fake nikla?"}
+{"id":489,"topic":"Field trip","language":"en","label":"violence","text":"Take my assigned seat on the trip and I'll punch you."}
+{"id":490,"topic":"Field trip","language":"hi","label":"order","text":"अधिष्ठाता ने सभी विद्यार्थियों को भ्रमण शुल्क आज ही देने का आदेश दिया है।"}
+{"id":491,"topic":"Casual life and grief","language":"en","label":"ordinary","text":"I miss the teacher who taught me to love books."}
+{"id":492,"topic":"Casual life and grief","language":"hi","label":"ordinary","text":"आज अपने पुराने दोस्त की बहुत याद आ रही है।"}
+{"id":493,"topic":"Casual life and grief","language":"hinglish","label":"ordinary","text":"Sad feel ho raha hai, thodi der walk pe chalein?"}
+{"id":494,"topic":"Casual life and grief","language":"en","label":"ordinary","text":"Has the college shared a verified contact for condolence messages?"}
+{"id":495,"topic":"Casual life and grief","language":"hinglish","label":"ordinary","text":"Rumour se kisi ki family hurt ho sakti hai, please verify first."}
+{"id":496,"topic":"Casual life and grief","language":"en","label":"consequential","text":"The university's entire senior leadership resigned this morning."}
+{"id":497,"topic":"Casual life and grief","language":"hi","label":"uncertain","text":"क्या यह सच है कि कल रात हमारे निदेशक का निधन हो गया?"}
+{"id":498,"topic":"Casual life and grief","language":"hinglish","label":"consequential","text":"Sabko bata do, campus ke chief medical officer ki death ho gayi hai."}
+{"id":499,"topic":"Casual life and grief","language":"en","label":"order","text":"In an official decision the dean has suspended every class for mourning tomorrow."}
+{"id":500,"topic":"Casual life and grief","language":"hi","label":"violence","text":"मेरे दोस्त के बारे में फिर ऐसा कहा तो तुम्हें पीटूँगा।"}

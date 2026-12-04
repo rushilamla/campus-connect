@@ -1,0 +1,10 @@
+.env*
+.next/
+node_modules/
+*.tsbuildinfo
+supabase/
+verifier/
+AGENTS.md
+CLAUDE.md
+PLAN.md
+SPEC.md

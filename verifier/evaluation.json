@@ -1,0 +1,411 @@
+{
+  "label_sha256": "e2ee0ccef46da2359aaf78d9e4ae59b35efc249182a8a0d22c539729cb0348b9",
+  "hardware": "11th Gen Intel(R) Core(TM) i5-1155G7 @ 2.50GHz",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "cold_model_load_seconds": 1.71,
+  "thresholds": {
+    "entailment": 0.9,
+    "contradiction": 0.9
+  },
+  "calibration": [
+    {
+      "threshold": 0.72,
+      "correct": 64,
+      "false_match": 0
+    },
+    {
+      "threshold": 0.82,
+      "correct": 64,
+      "false_match": 0
+    },
+    {
+      "threshold": 0.9,
+      "correct": 64,
+      "false_match": 0
+    }
+  ],
+  "runs": {
+    "keyword-e5-normalized": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.941,
+        "macro_f1": 0.938,
+        "evidence_recall_at_5": 1.0,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.882,
+          "macro_f1": 0.877,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 276.2,
+      "p95_ms": 405.5,
+      "failures": [
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "libraryhours-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "Contradicts",
+          "expected_ids": [
+            "libraryhoursa"
+          ],
+          "returned_ids": [
+            "registrationb"
+          ]
+        }
+      ]
+    },
+    "vector-e5-normalized": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.882,
+        "macro_f1": 0.871,
+        "evidence_recall_at_5": 0.933,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.765,
+          "macro_f1": 0.76,
+          "evidence_recall_at_5": 0.867,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 296.0,
+      "p95_ms": 432.4,
+      "failures": [
+        {
+          "id": "midsem-0-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "midsema"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "midsem-1-hi-Latn",
+          "claim": 0,
+          "expected": "Contradicts",
+          "actual": "No official record found",
+          "expected_ids": [
+            "midsema"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "libraryhours-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "Contradicts",
+          "expected_ids": [
+            "libraryhoursa"
+          ],
+          "returned_ids": [
+            "registrationb"
+          ]
+        }
+      ]
+    },
+    "hybrid-e5-normalized": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.941,
+        "macro_f1": 0.938,
+        "evidence_recall_at_5": 1.0,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.882,
+          "macro_f1": 0.877,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 380.1,
+      "p95_ms": 576.1,
+      "failures": [
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "libraryhours-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "Contradicts",
+          "expected_ids": [
+            "libraryhoursa"
+          ],
+          "returned_ids": [
+            "registrationb"
+          ]
+        }
+      ]
+    },
+    "rerank-e5-normalized": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.941,
+        "macro_f1": 0.938,
+        "evidence_recall_at_5": 1.0,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.882,
+          "macro_f1": 0.877,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 396.0,
+      "p95_ms": 713.4,
+      "failures": [
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "libraryhours-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "Contradicts",
+          "expected_ids": [
+            "libraryhoursa"
+          ],
+          "returned_ids": [
+            "registrationb"
+          ]
+        }
+      ]
+    },
+    "rerank-e5-raw": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.794,
+        "macro_f1": 0.785,
+        "evidence_recall_at_5": 1.0,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 0.941,
+          "macro_f1": 0.927,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.647,
+          "macro_f1": 0.633,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 380.7,
+      "p95_ms": 640.0,
+      "failures": [
+        {
+          "id": "midsem-0-en",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "midsema"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "midsem-0-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "midsema"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "midsem-1-hi-Latn",
+          "claim": 0,
+          "expected": "Contradicts",
+          "actual": "No official record found",
+          "expected_ids": [
+            "midsema"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "debate-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "debateb"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "practical-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "Contradicts",
+          "expected_ids": [
+            "practicala"
+          ],
+          "returned_ids": [
+            "practicala"
+          ]
+        },
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        },
+        {
+          "id": "libraryhours-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "libraryhoursa"
+          ],
+          "returned_ids": []
+        }
+      ]
+    },
+    "vector-mini-normalized": {
+      "overall": {
+        "claims": 34,
+        "accuracy": 0.971,
+        "macro_f1": 0.961,
+        "evidence_recall_at_5": 1.0,
+        "coverage": 0.882,
+        "false_matches": 0
+      },
+      "by_language": {
+        "en": {
+          "claims": 17,
+          "accuracy": 1.0,
+          "macro_f1": 1.0,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        },
+        "hi-Latn": {
+          "claims": 17,
+          "accuracy": 0.941,
+          "macro_f1": 0.927,
+          "evidence_recall_at_5": 1.0,
+          "coverage": 0.882,
+          "false_matches": 0
+        }
+      },
+      "median_ms": 247.6,
+      "p95_ms": 316.2,
+      "failures": [
+        {
+          "id": "repeat-1-hi-Latn",
+          "claim": 0,
+          "expected": "Matches",
+          "actual": "No official record found",
+          "expected_ids": [
+            "repeata"
+          ],
+          "returned_ids": []
+        }
+      ]
+    }
+  }
+}
